@@ -1,189 +1,114 @@
-const t = [{
-    cat: "Bảng Biến Thiên",
-    name: "Hàm Số Bậc Nhất · Hệ số a>0",
-    code: `\\begin{tikzpicture}[scale=1, font=\\footnotesize, line join=round, line cap=round, >=stealth]
+const t=[{cat:"Bảng Biến Thiên",name:"Hàm Số Bậc Nhất · Hệ số a>0",code:`\\begin{tikzpicture}[scale=1, font=\\footnotesize, line join=round, line cap=round, >=stealth]
 	\\tkzTabInit[nocadre=false,lgt=1,espcl=2,deltacl=0.5]
 	{$x$/.7 ,$y'$/.7,$y$/2}
 	{$-\\infty$ , $+\\infty$}
 	\\tkzTabLine{ , + , }
 	\\tkzTabVar{-/$-\\infty$ , +/$+\\infty$}
-\\end{tikzpicture}`
-}, {
-    cat: "Bảng Biến Thiên",
-    name: "Hàm Số Bậc Nhất · Hệ số a<0",
-    code: `\\begin{tikzpicture}[scale=1, font=\\footnotesize, line join=round, line cap=round, >=stealth]
+\\end{tikzpicture}`},{cat:"Bảng Biến Thiên",name:"Hàm Số Bậc Nhất · Hệ số a<0",code:`\\begin{tikzpicture}[scale=1, font=\\footnotesize, line join=round, line cap=round, >=stealth]
 	\\tkzTabInit[nocadre=false,lgt=1,espcl=2,deltacl=0.5]
 	{$x$/.7 ,$y'$/.7,$y$/2}
 	{$-\\infty$ , $+\\infty$}
 	\\tkzTabLine{ , - , }
 	\\tkzTabVar{+/$+\\infty$ , -/$-\\infty$}
-\\end{tikzpicture}`
-}, {
-    cat: "Bảng Biến Thiên",
-    name: "Hàm Số Bậc Hai · Hệ Số a>0",
-    code: `\\begin{tikzpicture}[scale=1, font=\\footnotesize, line join=round, line cap=round, >=stealth]
+\\end{tikzpicture}`},{cat:"Bảng Biến Thiên",name:"Hàm Số Bậc Hai · Hệ Số a>0",code:`\\begin{tikzpicture}[scale=1, font=\\footnotesize, line join=round, line cap=round, >=stealth]
 	\\tkzTabInit[nocadre=false,lgt=1,espcl=2,deltacl=0.5]
 	{$x$/.7 ,$y'$/.7,$y$/2}
 	{$-\\infty$ , $x_{CT}$ , $+\\infty$}
 	\\tkzTabLine{ , - , $0$ , + , }
 	\\tkzTabVar{+/$+\\infty$ , -/$f(x_{CT})$ , +/$+\\infty$}
-\\end{tikzpicture}`
-}, {
-    cat: "Bảng Biến Thiên",
-    name: "Hàm Số Bậc Hai · Hệ Số a<0",
-    code: `\\begin{tikzpicture}[scale=1, font=\\footnotesize, line join=round, line cap=round, >=stealth]
+\\end{tikzpicture}`},{cat:"Bảng Biến Thiên",name:"Hàm Số Bậc Hai · Hệ Số a<0",code:`\\begin{tikzpicture}[scale=1, font=\\footnotesize, line join=round, line cap=round, >=stealth]
 	\\tkzTabInit[nocadre=false,lgt=1,espcl=2,deltacl=0.5]
 	{$x$/.7 ,$y'$/.7,$y$/2}
 	{$-\\infty$ , $x_{CD}$ , $+\\infty$}
 	\\tkzTabLine{ , + , $0$ , - , }
 	\\tkzTabVar{-/$-\\infty$ , +/$f(x_{CD})$ , -/$-\\infty$}
-\\end{tikzpicture}`
-}, {
-    cat: "Bảng Biến Thiên",
-    name: "Hàm Số Bậc 3 · a>0, Delta >0",
-    code: `\\begin{tikzpicture}[scale=1, font=\\footnotesize, line join=round, line cap=round, >=stealth]
+\\end{tikzpicture}`},{cat:"Bảng Biến Thiên",name:"Hàm Số Bậc 3 · a>0, Delta >0",code:`\\begin{tikzpicture}[scale=1, font=\\footnotesize, line join=round, line cap=round, >=stealth]
 	\\tkzTabInit[nocadre=false,lgt=1,espcl=2,deltacl=0.5]
 	{$x$/.7 ,$y'$/.7,$y$/2}
 	{$-\\infty$ , $x_{CD}$ , $x_{CT}$ , $+\\infty$}
 	\\tkzTabLine{ , + , $0$ , - , $0$ , + , }
 	\\tkzTabVar{-/$-\\infty$ , +/$f(x_{CD})$ , -/$f(x_{CT})$ , +/$+\\infty$}
-\\end{tikzpicture}`
-}, {
-    cat: "Bảng Biến Thiên",
-    name: "Hàm Số Bậc 3 · a<0, Delta >0",
-    code: `\\begin{tikzpicture}[scale=1, font=\\footnotesize, line join=round, line cap=round, >=stealth]
+\\end{tikzpicture}`},{cat:"Bảng Biến Thiên",name:"Hàm Số Bậc 3 · a<0, Delta >0",code:`\\begin{tikzpicture}[scale=1, font=\\footnotesize, line join=round, line cap=round, >=stealth]
 	\\tkzTabInit[nocadre=false,lgt=1,espcl=2,deltacl=0.5]
 	{$x$/.7 ,$y'$/.7,$y$/2}
 	{$-\\infty$ , $x_{CT}$ , $x_{CD}$ , $+\\infty$}
 	\\tkzTabLine{ , - , $0$ , + , $0$ , - , }
 	\\tkzTabVar{+/$+\\infty$ , -/$f(x_{CT})$ , +/$f(x_{CD})$ , -/$-\\infty$}
-\\end{tikzpicture}`
-}, {
-    cat: "Bảng Biến Thiên",
-    name: "Hàm Số Bậc 3 · a>0, Delta=0 nghiệm kép",
-    code: `\\begin{tikzpicture}[scale=1, font=\\footnotesize, line join=round, line cap=round, >=stealth]
+\\end{tikzpicture}`},{cat:"Bảng Biến Thiên",name:"Hàm Số Bậc 3 · a>0, Delta=0 nghiệm kép",code:`\\begin{tikzpicture}[scale=1, font=\\footnotesize, line join=round, line cap=round, >=stealth]
 	\\tkzTabInit[nocadre=false,lgt=1,espcl=2,deltacl=0.5]
 	{$x$/.7 ,$y'$/.7,$y$/2}
 	{$-\\infty$ , $x_0$ , $+\\infty$}
 	\\tkzTabLine{ , + , $0$ , + , }
 	\\tkzTabVar{-/$-\\infty$ , R , +/$+\\infty$}
 	\\tkzTabIma{1}{3}{2}{$f(x_0)$}
-\\end{tikzpicture}`
-}, {
-    cat: "Bảng Biến Thiên",
-    name: "Hàm Số Bậc 3 · a<0, Delta=0 nghiệm kép",
-    code: `\\begin{tikzpicture}[scale=1, font=\\footnotesize, line join=round, line cap=round, >=stealth]
+\\end{tikzpicture}`},{cat:"Bảng Biến Thiên",name:"Hàm Số Bậc 3 · a<0, Delta=0 nghiệm kép",code:`\\begin{tikzpicture}[scale=1, font=\\footnotesize, line join=round, line cap=round, >=stealth]
 	\\tkzTabInit[nocadre=false,lgt=1,espcl=2,deltacl=0.5]
 	{$x$/.7 ,$y'$/.7,$y$/2}
 	{$-\\infty$ , $x_0$ , $+\\infty$}
 	\\tkzTabLine{ , - , $0$ , - , }
 	\\tkzTabVar{+/$+\\infty$ , R , -/$-\\infty$}
 	\\tkzTabIma{1}{3}{2}{$f(x_0)$}
-\\end{tikzpicture}`
-}, {
-    cat: "Bảng Biến Thiên",
-    name: "Hàm Số Bậc 3 · a>0, Delta=0 vô nghiệm",
-    code: `\\begin{tikzpicture}[scale=1, font=\\footnotesize, line join=round, line cap=round, >=stealth]
+\\end{tikzpicture}`},{cat:"Bảng Biến Thiên",name:"Hàm Số Bậc 3 · a>0, Delta=0 vô nghiệm",code:`\\begin{tikzpicture}[scale=1, font=\\footnotesize, line join=round, line cap=round, >=stealth]
 	\\tkzTabInit[nocadre=false,lgt=1,espcl=2,deltacl=0.5]
 	{$x$/.7 ,$y'$/.7,$y$/2}
 	{$-\\infty$ , $+\\infty$}
 	\\tkzTabLine{ , + , }
 	\\tkzTabVar{-/$-\\infty$ , +/$+\\infty$}
-\\end{tikzpicture}`
-}, {
-    cat: "Bảng Biến Thiên",
-    name: "Hàm Số Bậc 3 · a<0, Delta=0 vô nghiệm",
-    code: `\\begin{tikzpicture}[scale=1, font=\\footnotesize, line join=round, line cap=round, >=stealth]
+\\end{tikzpicture}`},{cat:"Bảng Biến Thiên",name:"Hàm Số Bậc 3 · a<0, Delta=0 vô nghiệm",code:`\\begin{tikzpicture}[scale=1, font=\\footnotesize, line join=round, line cap=round, >=stealth]
 	\\tkzTabInit[nocadre=false,lgt=1,espcl=2,deltacl=0.5]
 	{$x$/.7 ,$y'$/.7,$y$/2}
 	{$-\\infty$ , $+\\infty$}
 	\\tkzTabLine{ , - , }
 	\\tkzTabVar{+/$+\\infty$ , -/$-\\infty$}
-\\end{tikzpicture}`
-}, {
-    cat: "Bảng Biến Thiên",
-    name: "Hàm Số Trùng Phương · a>0, y'=0 3 nghiệm",
-    code: `\\begin{tikzpicture}[scale=1, font=\\footnotesize, line join=round, line cap=round, >=stealth]
+\\end{tikzpicture}`},{cat:"Bảng Biến Thiên",name:"Hàm Số Trùng Phương · a>0, y'=0 3 nghiệm",code:`\\begin{tikzpicture}[scale=1, font=\\footnotesize, line join=round, line cap=round, >=stealth]
 	\\tkzTabInit[nocadre=false,lgt=1,espcl=2,deltacl=0.5]
 	{$x$/.7 ,$y'$/.7,$y$/2}
 	{$-\\infty$ , $-x_0$ , $0$ , $x_0$ , $+\\infty$}
 	\\tkzTabLine{ , - , $0$ , + , $0$ , - , $0$ , + , }
 	\\tkzTabVar{+/$+\\infty$ , -/$f(x_0)$, +/$f(0)$ , -/$f(x_0)$ , +/$+\\infty$}
-\\end{tikzpicture}`
-}, {
-    cat: "Bảng Biến Thiên",
-    name: "Hàm Số Trùng Phương · a<0, y'=0 3 nghiệm",
-    code: `\\begin{tikzpicture}[scale=1, font=\\footnotesize, line join=round, line cap=round, >=stealth]
+\\end{tikzpicture}`},{cat:"Bảng Biến Thiên",name:"Hàm Số Trùng Phương · a<0, y'=0 3 nghiệm",code:`\\begin{tikzpicture}[scale=1, font=\\footnotesize, line join=round, line cap=round, >=stealth]
 	\\tkzTabInit[nocadre=false,lgt=1,espcl=2,deltacl=0.5]
 	{$x$/.7 ,$y'$/.7,$y$/2}
 	{$-\\infty$ , $-x_0$ , $0$ , $x_0$ , $+\\infty$}
 	\\tkzTabLine{ , + , $0$ , - , $0$ , + , $0$ , - , }
 	\\tkzTabVar{-/$-\\infty$ , +/$f(x_0)$, -/$f(0)$ , +/$f(x_0)$ , -/$-\\infty$}
-\\end{tikzpicture}`
-}, {
-    cat: "Bảng Biến Thiên",
-    name: "Hàm Số Trùng Phương · a>0, y'=0 có 1 nghiệm",
-    code: `\\begin{tikzpicture}[scale=1, font=\\footnotesize, line join=round, line cap=round, >=stealth]
+\\end{tikzpicture}`},{cat:"Bảng Biến Thiên",name:"Hàm Số Trùng Phương · a>0, y'=0 có 1 nghiệm",code:`\\begin{tikzpicture}[scale=1, font=\\footnotesize, line join=round, line cap=round, >=stealth]
 	\\tkzTabInit[nocadre=false,lgt=1,espcl=2,deltacl=0.5]
 	{$x$/.7 ,$y'$/.7,$y$/2}
 	{$-\\infty$ , $0$ , $+\\infty$}
 	\\tkzTabLine{ , - , $0$ , + , }
 	\\tkzTabVar{+/$+\\infty$ , -/$y_{CT}$ , +/$+\\infty$}
-\\end{tikzpicture}`
-}, {
-    cat: "Bảng Biến Thiên",
-    name: "Hàm Số Trùng Phương · a<0, y'=0 có 1 nghiệm",
-    code: `\\begin{tikzpicture}[scale=1, font=\\footnotesize, line join=round, line cap=round, >=stealth]
+\\end{tikzpicture}`},{cat:"Bảng Biến Thiên",name:"Hàm Số Trùng Phương · a<0, y'=0 có 1 nghiệm",code:`\\begin{tikzpicture}[scale=1, font=\\footnotesize, line join=round, line cap=round, >=stealth]
 	\\tkzTabInit[nocadre=false,lgt=1,espcl=2,deltacl=0.5]
 	{$x$/.7 ,$y'$/.7,$y$/2}
 	{$-\\infty$ , $0$ , $+\\infty$}
 	\\tkzTabLine{ , + , $0$ , - , }
 	\\tkzTabVar{-/$-\\infty$ , +/$y_{CD}$ , -/$-\\infty$}
-\\end{tikzpicture}`
-}, {
-    cat: "Bảng Biến Thiên",
-    name: "Phân Thức Bậc Nhất/ Bậc Nhất · Đạo hàm y'>0",
-    code: `\\begin{tikzpicture}[scale=1, font=\\footnotesize, line join=round, line cap=round, >=stealth]
+\\end{tikzpicture}`},{cat:"Bảng Biến Thiên",name:"Phân Thức Bậc Nhất/ Bậc Nhất · Đạo hàm y'>0",code:`\\begin{tikzpicture}[scale=1, font=\\footnotesize, line join=round, line cap=round, >=stealth]
 	\\tkzTabInit[nocadre=false,lgt=1,espcl=2,deltacl=0.5]
 	{$x$/.7 ,$y'$/.7,$y$/2}
 	{$-\\infty$ , $x_0$ , $+\\infty$}
 	\\tkzTabLine{ , + , d , + , }
 	\\tkzTabVar{-/$\\dfrac{a}{c}$ , +D-/$+\\infty$/$-\\infty$ , +/$\\dfrac{a}{c}$}
-\\end{tikzpicture}`
-}, {
-    cat: "Bảng Biến Thiên",
-    name: "Phân Thức Bậc Nhất/ Bậc Nhất · Đạo hàm y'<0",
-    code: `\\begin{tikzpicture}[scale=1, font=\\footnotesize, line join=round, line cap=round, >=stealth]
+\\end{tikzpicture}`},{cat:"Bảng Biến Thiên",name:"Phân Thức Bậc Nhất/ Bậc Nhất · Đạo hàm y'<0",code:`\\begin{tikzpicture}[scale=1, font=\\footnotesize, line join=round, line cap=round, >=stealth]
 	\\tkzTabInit[nocadre=false,lgt=1,espcl=2,deltacl=0.5]
 	{$x$/.7 ,$y'$/.7,$y$/2}
 	{$-\\infty$ , $x_0$ , $+\\infty$}
 	\\tkzTabLine{ , - , d , - , }
 	\\tkzTabVar{+/$\\dfrac{a}{c}$ , -D+/$-\\infty$/$+\\infty$ , -/$\\dfrac{a}{c}$}
-\\end{tikzpicture}`
-}, {
-    cat: "Bảng Biến Thiên",
-    name: "Phân Thức Bậc Hai/ Bậc Nhất · Đạo hàm y'>0",
-    code: `\\begin{tikzpicture}[scale=1, font=\\footnotesize, line join=round, line cap=round, >=stealth]
+\\end{tikzpicture}`},{cat:"Bảng Biến Thiên",name:"Phân Thức Bậc Hai/ Bậc Nhất · Đạo hàm y'>0",code:`\\begin{tikzpicture}[scale=1, font=\\footnotesize, line join=round, line cap=round, >=stealth]
 		\\tkzTabInit[nocadre=false,lgt=1,espcl=2,deltacl=0.5]
 		{$x$/.7 ,$y'$/.7,$y$/2}
 		{$-\\infty$, $x_1$ , $txd$ ,$x_2$ , $+\\infty$}
 		\\tkzTabLine{,+ , 0 , - , d , - ,0 ,+, }
 		\\tkzTabVar{-/$-\\infty$,+/$f(x_1)$,-D+/$-\\infty$/$+\\infty$,-/$f(x_2) $,+/$+\\infty$}
-	\\end{tikzpicture}`
-}, {
-    cat: "Bảng Biến Thiên",
-    name: "Phân Thức Bậc Hai/ Bậc Nhất · Đạo hàm y'<0",
-    code: `\\begin{tikzpicture}[scale=1, font=\\footnotesize, line join=round, line cap=round, >=stealth]
+	\\end{tikzpicture}`},{cat:"Bảng Biến Thiên",name:"Phân Thức Bậc Hai/ Bậc Nhất · Đạo hàm y'<0",code:`\\begin{tikzpicture}[scale=1, font=\\footnotesize, line join=round, line cap=round, >=stealth]
 		\\tkzTabInit[nocadre=false,lgt=1,espcl=2,deltacl=0.5]
 		{$x$/.7 ,$y'$/.7,$y$/2}
 		{$-\\infty$, $x_1$ , $txd$ ,$x_2$ , $+\\infty$}
 		\\tkzTabLine{,- , 0 , + , d , + ,0 ,-, }
 		\\tkzTabVar{+/$+\\infty$,-/$f(x_1)$,+D-/$+\\infty$/$-\\infty$,+/$f(x_2) $,-/$-\\infty$}
-	\\end{tikzpicture}`
-}, {
-    cat: "Đồ Thị Hàm Số",
-    name: "Hàm Số Bậc Nhất · Hệ Số a,b thay đổi",
-    code: `\\begin{tikzpicture}[scale=1, font=\\footnotesize, line join=round, line cap=round, >=stealth]
+	\\end{tikzpicture}`},{cat:"Đồ Thị Hàm Số",name:"Hàm Số Bậc Nhất · Hệ Số a,b thay đổi",code:`\\begin{tikzpicture}[scale=1, font=\\footnotesize, line join=round, line cap=round, >=stealth]
 	\\def\\a{-2}\\def\\b{3}
 	\\draw[color=gray,dash pattern=on 1pt off 1pt,xstep=1.0cm,ystep=1.0cm] (-5.2,-5.2) grid (5.2,5.2);
 	\\draw[->] (-5,0) -- (5,0) node[below] {$x$};
@@ -191,11 +116,7 @@ const t = [{
 	\\fill (0,0) circle (1pt) node[below left]{$O$};
 	\\clip (-5,-5)rectangle(5,5);
 	\\draw[thick,samples=150,smooth,domain=-5:5] plot(\\x,{\\a*\\x+(\\b)});
-\\end{tikzpicture}`
-}, {
-    cat: "Đồ Thị Hàm Số",
-    name: "Hàm Số Bậc Hai · Hệ Số a,b,c thay đổi",
-    code: `\\begin{tikzpicture}[scale=1, font=\\footnotesize, line join=round, line cap=round, >=stealth]
+\\end{tikzpicture}`},{cat:"Đồ Thị Hàm Số",name:"Hàm Số Bậc Hai · Hệ Số a,b,c thay đổi",code:`\\begin{tikzpicture}[scale=1, font=\\footnotesize, line join=round, line cap=round, >=stealth]
 	\\def\\a{1}\\def\\b{-2}\\def\\c{3}
 	\\draw[color=gray,dash pattern=on 1pt off 1pt,xstep=1.0cm,ystep=1.0cm] (-5.2,-5.2) grid (5.2,5.2);
 	\\draw[->] (-5,0) -- (5,0) node[below] {$x$};
@@ -203,11 +124,7 @@ const t = [{
 	\\fill (0,0) circle (1pt) node[below left]{$O$};
 	\\clip (-5,-5)rectangle(5,5);
 	\\draw[thick,samples=150,smooth,domain=-5:5] plot(\\x,{\\a*(\\x)^2+(\\b)*\\x+(\\c)});
-\\end{tikzpicture}`
-}, {
-    cat: "Đồ Thị Hàm Số",
-    name: "Hàm Số Trùng Phương · Hệ Số a,b,c thay đổi",
-    code: `\\begin{tikzpicture}[scale=1, font=\\footnotesize, line join=round, line cap=round, >=stealth]
+\\end{tikzpicture}`},{cat:"Đồ Thị Hàm Số",name:"Hàm Số Trùng Phương · Hệ Số a,b,c thay đổi",code:`\\begin{tikzpicture}[scale=1, font=\\footnotesize, line join=round, line cap=round, >=stealth]
 	\\def\\a{1} \\def\\b{-2}\\def\\c{-2}
 	\\draw[color=gray,dash pattern=on 1pt off 1pt,xstep=1.0cm,ystep=1.0cm] (-5.2,-5.2) grid (5.2,5.2);
 	\\draw[->] (-5,0) -- (5,0) node[below] {$x$};
@@ -215,11 +132,7 @@ const t = [{
 	\\fill (0,0) circle (1pt) node[below left]{$O$};
 	\\clip (-5,-5)rectangle(5,5);
 	\\draw[thick,samples=150,smooth,domain=-4:4] plot(\\x,{\\a*(\\x)^4+(\\b)*(\\x)^2+(\\c)});
-\\end{tikzpicture}`
-}, {
-    cat: "Đồ Thị Hàm Số",
-    name: "Hàm Số Bậc Ba · Hệ Số a,b,c,d thay đổi",
-    code: `\\begin{tikzpicture}[scale=1, font=\\footnotesize, line join=round, line cap=round, >=stealth]
+\\end{tikzpicture}`},{cat:"Đồ Thị Hàm Số",name:"Hàm Số Bậc Ba · Hệ Số a,b,c,d thay đổi",code:`\\begin{tikzpicture}[scale=1, font=\\footnotesize, line join=round, line cap=round, >=stealth]
 	\\def\\a{1} \\def\\b{-3}\\def\\c{0}\\def\\d{2}
 	\\draw[color=gray,dash pattern=on 1pt off 1pt,xstep=1.0cm,ystep=1.0cm] (-5.2,-5.2) grid (5.2,5.2);
 		\\draw[->] (-5,0) -- (5,0) node[below] {$x$};
@@ -227,11 +140,7 @@ const t = [{
 	\\fill (0,0) circle (1pt) node[below left]{$O$};
 	\\clip (-5,-5)rectangle(5,5);
 	\\draw[thick,samples=150,smooth,domain=-5:5] plot(\\x,{\\a*(\\x)^3+(\\b)*(\\x)^2+(\\c)*\\x+(\\d)});
-\\end{tikzpicture}`
-}, {
-    cat: "Đồ Thị Hàm Số",
-    name: "Phân Thức Bậc Một/Bậc Một · Hệ Số a,b,c,d thay đổi",
-    code: `\\begin{tikzpicture}[scale=1, font=\\footnotesize, line join=round, line cap=round, >=stealth]
+\\end{tikzpicture}`},{cat:"Đồ Thị Hàm Số",name:"Phân Thức Bậc Một/Bậc Một · Hệ Số a,b,c,d thay đổi",code:`\\begin{tikzpicture}[scale=1, font=\\footnotesize, line join=round, line cap=round, >=stealth]
 	\\def\\a{1}	\\def\\b{1}	\\def\\c{1}	\\def\\d{-1}
 	\\def\\tcn{\\a/\\c}\\def\\tcd{-\\d/\\c}
 	\\draw[color=gray,dash pattern=on 1pt off 1pt,xstep=1.0cm,ystep=1.0cm] (-5.2,-5.2) grid (5.2,5.2);
@@ -243,11 +152,7 @@ const t = [{
 	\\pgfmathsetmacro{\\can}{-(\\d)/(\\c)}
 	\\draw[magenta,thick,samples=150,smooth,domain=-5:{\\can-.1}] plot(\\x,{(\\a*\\x+(\\b))/(\\c*\\x+(\\d))});
 	\\draw[magenta,thick,samples=150,smooth,domain={\\can+.1}:5] plot(\\x,{(\\a*\\x+(\\b))/(\\c*\\x+(\\d))}); 
-\\end{tikzpicture}`
-}, {
-    cat: "Đồ Thị Hàm Số",
-    name: "Phân Thức Bậc Hai/Bậc Một · Hệ Số a,b,c,d thay đổi",
-    code: `\\begin{tikzpicture}[scale=1, font=\\footnotesize, line join=round, line cap=round, >=stealth]
+\\end{tikzpicture}`},{cat:"Đồ Thị Hàm Số",name:"Phân Thức Bậc Hai/Bậc Một · Hệ Số a,b,c,d thay đổi",code:`\\begin{tikzpicture}[scale=1, font=\\footnotesize, line join=round, line cap=round, >=stealth]
 	% Định nghĩa các hệ số của hàm số
 	\\def\\a{1}	\\def\\b{0}	\\def\\c{1}	\\def\\d{2}	\\def\\e{-1}	
 	% Xác định tiệm cận đứng
@@ -269,11 +174,7 @@ const t = [{
 	\\draw[magenta, thick, samples=150, smooth, domain=-5:{\\tcd-.1}] plot (\\x, {(\\a*\\x*\\x + \\b*\\x + \\c)/(\\d*\\x + \\e)});
 	\\draw[magenta, thick, samples=150, smooth, domain={\\tcd+.1}:5] plot (\\x, {(\\a*\\x*\\x + \\b*\\x + \\c)/(\\d*\\x + \\e)});
 	
-\\end{tikzpicture}`
-}, {
-    cat: "Đồ Thị Hàm Số",
-    name: "Hàm Số Biết giao điểm với Ox · Căt Ox 3 nghiệm",
-    code: `\\begin{tikzpicture}[scale=1, font=\\footnotesize, line join=round, line cap=round, >=stealth]
+\\end{tikzpicture}`},{cat:"Đồ Thị Hàm Số",name:"Hàm Số Biết giao điểm với Ox · Căt Ox 3 nghiệm",code:`\\begin{tikzpicture}[scale=1, font=\\footnotesize, line join=round, line cap=round, >=stealth]
         % Vẽ trục tọa độ
         \\draw[->] (-1.2,0) -- (4.2,0) node[below] {$x$}; % Trục x
         \\draw[->] (0,-3.25) -- (0,3.5) node[right] {$y$}; % Trục y
@@ -291,11 +192,7 @@ const t = [{
         % Ghi chú điểm giao cắt với trục x
         \\foreach \\x in {-0.5, 1, 3} % Các nghiệm của f(x)
             \\draw[fill] (\\x,0) circle (1pt);
-    \\end{tikzpicture}`
-}, {
-    cat: "HHKG",
-    name: "Chóp Đáy Tam Giác · Cạnh bên vuông đáy",
-    code: `\\begin{tikzpicture}[scale=1, font=\\footnotesize, line join=round, line cap=round, >=stealth]
+    \\end{tikzpicture}`},{cat:"HHKG",name:"Chóp Đáy Tam Giác · Cạnh bên vuông đáy",code:`\\begin{tikzpicture}[scale=1, font=\\footnotesize, line join=round, line cap=round, >=stealth]
 	\\def\\ac{4} \\def\\ab{2} \\def\\h{4} \\def\\gocA{50} 
 	\\coordinate[label=left:$A$] (A) at (0,0);
 	\\coordinate[label=right:$C$] (C) at (\\ac,0);
@@ -305,11 +202,7 @@ const t = [{
 	\\draw[dashed] (A)--(C);
 	\\foreach \\diem in {A,B,C,S}	\\fill (\\diem)circle(1pt);
 	\\draw (A)--++(90:0.2)--++(0:0.2)--++(-90:0.2);
-\\end{tikzpicture}`
-}, {
-    cat: "HHKG",
-    name: "Chóp Đáy Tam Giác · Chóp Đều",
-    code: `\\begin{tikzpicture}[scale=1, font=\\footnotesize, line join=round, line cap=round, >=stealth]
+\\end{tikzpicture}`},{cat:"HHKG",name:"Chóp Đáy Tam Giác · Chóp Đều",code:`\\begin{tikzpicture}[scale=1, font=\\footnotesize, line join=round, line cap=round, >=stealth]
 	\\def\\ac{4} 	\\def\\ab{2} 	\\def\\h{4} \\def\\gocA{50} 
 	\\coordinate[label=left:$A$] (A) at (0,0);
 	\\coordinate[label=right:$C$] (C) at (\\ac,0);
@@ -320,11 +213,7 @@ const t = [{
 	\\draw (A)--(B)--(C)--(S)--cycle (S)--(B);
 	\\draw[dashed] (M)--(A)--(C) (G)--(S);
 	\\foreach \\diem in {A,B,C,S,G,M}	\\fill (\\diem)circle(1pt);
-\\end{tikzpicture}`
-}, {
-    cat: "HHKG",
-    name: "Chóp Đáy Tam Giác · Chóp (SAB) Vuông Đáy (ABC)",
-    code: `\\begin{tikzpicture}[magenta,scale=1, font=\\footnotesize, line join=round, line cap=round, >=stealth]
+\\end{tikzpicture}`},{cat:"HHKG",name:"Chóp Đáy Tam Giác · Chóp (SAB) Vuông Đáy (ABC)",code:`\\begin{tikzpicture}[magenta,scale=1, font=\\footnotesize, line join=round, line cap=round, >=stealth]
 		\\def\\ac{4} \\def\\ab{2} \\def\\h{4} \\def\\gocA{50} 
 		\\coordinate[label=left:$A$] (A) at (0,0);
 		\\coordinate[label=right:$C$] (C) at (\\ac,0);
@@ -335,11 +224,7 @@ const t = [{
 		\\draw[dashed] (A)--(C);
 		\\foreach \\diem in {A,B,C,S,M}	\\fill (\\diem)circle(1pt);
 		\\draw (M)--++(90:0.2)--++(-45  :0.2)--++(-90:0.2);
-	\\end{tikzpicture}`
-}, {
-    cat: "HHKG",
-    name: "Chóp Đáy Tứ Giác · Mặt Bên Vuông Góc Đáy",
-    code: `\\begin{tikzpicture}[scale=.75, font=\\footnotesize, line join=round, line cap=round, >=stealth]
+	\\end{tikzpicture}`},{cat:"HHKG",name:"Chóp Đáy Tứ Giác · Mặt Bên Vuông Góc Đáy",code:`\\begin{tikzpicture}[scale=.75, font=\\footnotesize, line join=round, line cap=round, >=stealth]
 	\\def\\bc{3.5} \\def\\ba{2} \\def\\h{4} \\def\\gocB{25}
 	\\coordinate[label=below left:$B$] (B) at (0,0);
 	\\coordinate[label=above right:$A$] (A) at (\\gocB:\\ba);
@@ -353,11 +238,7 @@ const t = [{
 	\\draw[dashed] (A)--(D) (H)--(S)--(A)--(B) (K)--(H)--(E);
 	\\foreach \\diem in {A,B,C,E,K,D,S,H}	\\fill (\\diem)circle(1pt);
 	%\\draw (H)--++(90:0.2)--++(0:0.2)--++(-90:0.2);
-\\end{tikzpicture}`
-}, {
-    cat: "HHKG",
-    name: "Chóp Đáy Tứ Giác · SA vuông đáy",
-    code: `\\begin{tikzpicture}[scale=1, font=\\footnotesize, line join=round, line cap=round, >=stealth]
+\\end{tikzpicture}`},{cat:"HHKG",name:"Chóp Đáy Tứ Giác · SA vuông đáy",code:`\\begin{tikzpicture}[scale=1, font=\\footnotesize, line join=round, line cap=round, >=stealth]
 	\\def\\bc{4} \\def\\ba{2} \\def\\h{4} \\def\\gocB{30} 
 	\\coordinate[label=below left:$B$] (B) at (0,0);
 	\\coordinate[label=above left:$A$] (A) at (\\gocB:\\ba);
@@ -369,11 +250,7 @@ const t = [{
 	\\foreach \\diem in {A,B,C,D,S}	
 	\\fill (\\diem)circle(1pt);
 	\\draw (A)--++(90:0.2)--++(0:0.2)--++(-90:0.2);
-\\end{tikzpicture}`
-}, {
-    cat: "HHKG",
-    name: "Chóp Đáy Tứ Giác · Chóp đều S.ABCD",
-    code: `\\begin{tikzpicture}[scale=1, font=\\footnotesize, line join=round, line cap=round, >=stealth]
+\\end{tikzpicture}`},{cat:"HHKG",name:"Chóp Đáy Tứ Giác · Chóp đều S.ABCD",code:`\\begin{tikzpicture}[scale=1, font=\\footnotesize, line join=round, line cap=round, >=stealth]
 	\\def\\bc{4} \\def\\ba{2} \\def\\h{4}  \\def\\gocB{30} 
 	\\coordinate[label=below left:$B$] (B) at (0,0);
 	\\coordinate[label=above right:$A$] (A) at (\\gocB:\\ba);
@@ -384,11 +261,7 @@ const t = [{
 	\\draw (B)--(C)--(D)--(S)--cycle (S)--(C);
 	\\draw[dashed] (C)--(A)--(D)--(B) (O)--(S)--(A)--(B);
 	\\foreach \\diem in {A,B,C,D,S,O}	\\fill (\\diem)circle(1pt);
-\\end{tikzpicture}`
-}, {
-    cat: "HHKG",
-    name: "Lăng Trụ Tam · Lăng Trụ Đứng ABC.A'B'C'",
-    code: `\\begin{tikzpicture}[scale=1, font=\\footnotesize, line join=round, line cap=round, >=stealth]
+\\end{tikzpicture}`},{cat:"HHKG",name:"Lăng Trụ Tam · Lăng Trụ Đứng ABC.A'B'C'",code:`\\begin{tikzpicture}[scale=1, font=\\footnotesize, line join=round, line cap=round, >=stealth]
 	\\def\\ac{4} \\def\\ab{2}  \\def\\h{4}  \\def\\gocA{50} 
 	\\coordinate[label=left:$A$] (A) at (0,0);
 	\\coordinate[label=right:$C$] (C) at (\\ac,0);
@@ -399,11 +272,7 @@ const t = [{
 	\\draw (A')--(A)--(B)--(C)--(C')--(A')--(B')--(C') (B)--(B');
 	\\draw[dashed] (A)--(C);
 	\\foreach \\diem in {A,B,C,A',B',C'} \\fill (\\diem)circle(1pt);
-\\end{tikzpicture}`
-}, {
-    cat: "HHKG",
-    name: "Lăng Trụ Tam · Lăng Trụ Nghiêng ABC.A'B'C'",
-    code: `\\begin{tikzpicture}[scale=1, font=\\footnotesize, line join=round, line cap=round, >=stealth]
+\\end{tikzpicture}`},{cat:"HHKG",name:"Lăng Trụ Tam · Lăng Trụ Nghiêng ABC.A'B'C'",code:`\\begin{tikzpicture}[scale=1, font=\\footnotesize, line join=round, line cap=round, >=stealth]
 	\\def\\ac{4} \\def\\ab{2} \\def\\h{4} \\def\\gocA{50} 
 	\\coordinate[label=left:$A$] (A) at (0,0);
 	\\coordinate[label=right:$C$] (C) at (\\ac,0);
@@ -414,11 +283,7 @@ const t = [{
 	\\draw (A')--(A)--(B)--(C)--(C')--(A')--(B')--(C') (B)--(B');
 	\\draw[dashed] (A)--(C);
 	\\foreach \\diem in {A,B,C,A',B',C'} \\fill (\\diem)circle(1pt);
-\\end{tikzpicture}`
-}, {
-    cat: "HHKG",
-    name: "Lăng Trụ Tam · Lăng Trụ Nghiêng ABC.A'B'C' Có H",
-    code: `\\begin{tikzpicture}[scale=1, font=\\footnotesize, line join=round, line cap=round, >=stealth]
+\\end{tikzpicture}`},{cat:"HHKG",name:"Lăng Trụ Tam · Lăng Trụ Nghiêng ABC.A'B'C' Có H",code:`\\begin{tikzpicture}[scale=1, font=\\footnotesize, line join=round, line cap=round, >=stealth]
 	\\def\\ac{4} \\def\\ab{2} \\def\\h{4} \\def\\gocA{50} 
 	\\coordinate[label=left:$A$] (A) at (0,0);
 	\\coordinate[label=right:$C$] (C) at (\\ac,0);
@@ -431,11 +296,7 @@ const t = [{
 	\\draw[dashed] (A)--(C);
 	\\draw (M)--(A');
 	\\foreach \\diem in {A,B,C,A',B',C',M} \\fill (\\diem)circle(1pt);
-\\end{tikzpicture}`
-}, {
-    cat: "HHKG",
-    name: "Lăng Trụ Tứ · Lăng Trụ Đứng ABCD.A'B'C'D'",
-    code: `\\begin{tikzpicture}[scale=1, font=\\footnotesize, line join=round, line cap=round, >=stealth]
+\\end{tikzpicture}`},{cat:"HHKG",name:"Lăng Trụ Tứ · Lăng Trụ Đứng ABCD.A'B'C'D'",code:`\\begin{tikzpicture}[scale=1, font=\\footnotesize, line join=round, line cap=round, >=stealth]
 	\\def\\bc{4} \\def\\ba{2} \\def\\h{4} \\def\\gocB{35} 
 	\\coordinate[label=below left:$B$] (B) at (0,0);
 	\\coordinate[label=above left:$A$] (A) at (\\gocB:\\ba);
@@ -448,11 +309,7 @@ const t = [{
 	\\draw (B')--(B)--(C)--(D)--(D')--(A')--(B')--(C')--(D') (C)--(C');
 	\\draw[dashed] (A')--(A)--(D) (A)--(B);
 	\\foreach \\diem in {A,B,C,D,A',B',C',D'}	\\fill (\\diem)circle(1pt);
-\\end{tikzpicture}`
-}, {
-    cat: "HHKG",
-    name: "Lăng Trụ Tứ · Lăng Trụ Nghiêng ABCD.A'B'C'D'",
-    code: `\\begin{tikzpicture}[scale=1, font=\\footnotesize, line join=round, line cap=round, >=stealth]
+\\end{tikzpicture}`},{cat:"HHKG",name:"Lăng Trụ Tứ · Lăng Trụ Nghiêng ABCD.A'B'C'D'",code:`\\begin{tikzpicture}[scale=1, font=\\footnotesize, line join=round, line cap=round, >=stealth]
 	\\def\\bc{4} \\def\\ba{2} \\def\\h{4} \\def\\gocB{35} 
 	\\coordinate[label=below left:$B$] (B) at (0,0);
 	\\coordinate[label=above left:$A$] (A) at (\\gocB:\\ba);
@@ -468,11 +325,7 @@ const t = [{
 	\\newcommand{\\gocv}[4][black]{\\draw[#1] ($(#3)!5pt!(#2)$)--($(#3)!2!($($(#3)!5pt!(#2)$)!.5!($(#3)!5pt!(#4)$)$)$)--($(#3)!5pt!(#4)$);}
 	\\gocv{A'}{H}{D}
 	\\foreach \\diem in {A,B,C,D,A',B',C',D',H}	\\fill (\\diem)circle(1pt);
-\\end{tikzpicture}`
-}, {
-    cat: "Biểu Đồ",
-    name: "Biểu Đồ Tròn · Tên trên hình",
-    code: `\\begin{tikzpicture}
+\\end{tikzpicture}`},{cat:"Biểu Đồ",name:"Biểu Đồ Tròn · Tên trên hình",code:`\\begin{tikzpicture}
 	% Định nghĩa các tỉ lệ phần trăm
 	\\def\\A{10}
 	\\def\\B{20}
@@ -504,11 +357,7 @@ const t = [{
 \\node at (\\angleA+\\angleB/2:\\radius + 0.25) {B};
 \\node at (\\angleA+\\angleB+\\angleC/2:\\radius + 0.25) {C};
 \\node at (\\angleA+\\angleB+\\angleC+\\angleD/2:\\radius + 0.25) {D};
-\\end{tikzpicture}`
-}, {
-    cat: "Biểu Đồ",
-    name: "Biểu Đồ Tròn · Tên trên hình có caption",
-    code: `\\begin{figure}[ht]
+\\end{tikzpicture}`},{cat:"Biểu Đồ",name:"Biểu Đồ Tròn · Tên trên hình có caption",code:`\\begin{figure}[ht]
 	\\centering
 \\begin{tikzpicture}
 	% Định nghĩa các tỉ lệ phần trăm
@@ -545,11 +394,7 @@ const t = [{
 \\end{tikzpicture}
 \\caption{Biểu đồ pie}
 \\label{fig:pie}
-\\end{figure}`
-}, {
-    cat: "Biểu Đồ",
-    name: "Biểu Đồ Tròn · Tên tách riêng",
-    code: `\\begin{tikzpicture}
+\\end{figure}`},{cat:"Biểu Đồ",name:"Biểu Đồ Tròn · Tên tách riêng",code:`\\begin{tikzpicture}
 	% Định nghĩa các tỉ lệ phần trăm và màu sắc
 	\\def\\A{10}
 	\\def\\B{20}
@@ -608,11 +453,7 @@ const t = [{
 		\\fill[pieD] (0,-3) rectangle (\\squareSize,-3+\\squareSize);
 		\\node[right] at (\\squareSize+0.2, -3+0.5*\\squareSize) {D (\\D\\%)};
 	\\end{scope}
-\\end{tikzpicture}`
-}, {
-    cat: "Biểu Đồ",
-    name: "Biểu Đồ Tròn · Tên tách riêng có caption",
-    code: `\\begin{figure}[ht]
+\\end{tikzpicture}`},{cat:"Biểu Đồ",name:"Biểu Đồ Tròn · Tên tách riêng có caption",code:`\\begin{figure}[ht]
 	\\centering
 \\begin{tikzpicture}
 	% Định nghĩa các tỉ lệ phần trăm và màu sắc
@@ -676,11 +517,7 @@ const t = [{
 \\end{tikzpicture}
 \\caption{Hình minh họa biểu đồ pie}
 \\label{fig:pie-minh-hoa}
-\\end{figure}`
-}, {
-    cat: "Biểu Đồ",
-    name: "Biểu Đồ Tròn · Các phần tách ra 1 chút",
-    code: `\\begin{tikzpicture}
+\\end{figure}`},{cat:"Biểu Đồ",name:"Biểu Đồ Tròn · Các phần tách ra 1 chút",code:`\\begin{tikzpicture}
 		% Định nghĩa các tỉ lệ phần trăm và màu sắc
 		\\def\\A{10}
 		\\def\\B{20}
@@ -744,11 +581,7 @@ const t = [{
 			\\fill[pieD] (0,-3) rectangle (\\squareSize,-3+\\squareSize);
 			\\node[right] at (\\squareSize+0.2, -3+0.5*\\squareSize) {D (\\D\\%)};
 		\\end{scope}
-	\\end{tikzpicture}`
-}, {
-    cat: "Biểu Đồ",
-    name: "Biểu Đồ Tròn · Hai biểu đồ ngang nhau",
-    code: `\\begin{figure}[ht]
+	\\end{tikzpicture}`},{cat:"Biểu Đồ",name:"Biểu Đồ Tròn · Hai biểu đồ ngang nhau",code:`\\begin{figure}[ht]
 	\\centering
 	\\begin{minipage}{0.35\\textwidth}
 		\\centering
@@ -894,11 +727,7 @@ const t = [{
 		\\label{fig:pie2}
 	\\end{minipage}
 	\\label{fig:pies}
-\\end{figure}`
-}, {
-    cat: "Biểu Đồ",
-    name: "Biểu Đồ Tròn · Hai biểu đồ dọc",
-    code: `\\begin{figure}[ht]
+\\end{figure}`},{cat:"Biểu Đồ",name:"Biểu Đồ Tròn · Hai biểu đồ dọc",code:`\\begin{figure}[ht]
 	\\centering
 	\\begin{minipage}{0.5\\textwidth}
 		\\centering
@@ -1044,11 +873,7 @@ const t = [{
 		\\label{fig:pie2}
 	\\end{minipage}
 	\\label{fig:pies}
-\\end{figure}`
-}, {
-    cat: "Biểu Đồ",
-    name: "Biểu đồ cột · Cột tự động",
-    code: `% Hàm để vẽ biểu đồ cột
+\\end{figure}`},{cat:"Biểu Đồ",name:"Biểu đồ cột · Cột tự động",code:`% Hàm để vẽ biểu đồ cột
 	\\newcommand{\\drawBarChart}[3]{% \\drawBarChart{x_values}{y_values}{labels}
 		\\begin{tikzpicture}
 			\\clip(-1,-1) rectangle (12,10);
@@ -1074,11 +899,7 @@ const t = [{
 	}
 	
 	% Gọi hàm để vẽ biểu đồ
-	\\drawBarChart{{1,2,3,4,5,6,7}}{{3,4,6,5,5,3,3}}{{"5{,}5","5{,}7","5{,}9","6{,}1","6{,}3","6{,}5","6{,}7"}}`
-}, {
-    cat: "Khối Tròn Xoay",
-    name: "Quay Quanh Ox · Quay f(x)",
-    code: `\\begin{tikzpicture}   
+	\\drawBarChart{{1,2,3,4,5,6,7}}{{3,4,6,5,5,3,3}}{{"5{,}5","5{,}7","5{,}9","6{,}1","6{,}3","6{,}5","6{,}7"}}`},{cat:"Khối Tròn Xoay",name:"Quay Quanh Ox · Quay f(x)",code:`\\begin{tikzpicture}   
  \\def\\xA{0.5}\\def\\yA{1.75}
  \\def\\xB{2}  \\def\\yB{0}
  \\def\\xC{4} \\def\\yC{2}
@@ -1114,11 +935,7 @@ const t = [{
  \\fill (\\point) circle (0.1pt) node[above right] {$\\label$};
  }
  \\fill (0,0) circle (1.5pt) node[above left]{$O$};
- \\end{tikzpicture}`
-}, {
-    cat: "Khối Tròn Xoay",
-    name: "Khối Nón · Nón Cơ Bản",
-    code: `\\begin{tikzpicture}[scale=1, font=\\footnotesize, line join=round, line cap=round, >=stealth]
+ \\end{tikzpicture}`},{cat:"Khối Tròn Xoay",name:"Khối Nón · Nón Cơ Bản",code:`\\begin{tikzpicture}[scale=1, font=\\footnotesize, line join=round, line cap=round, >=stealth]
 \\def\\x{3} % Bán kính trụ lớn
 \\pgfmathsetmacro{\\y}{\\x/4} % Bán kính trục bé
 \\def\\h{5} % Chiều cao
@@ -1128,11 +945,7 @@ const t = [{
 \\draw (A) arc (0:-180:{\\x} and {\\y})--(S)--cycle;
 \\draw[dashed] (S)--(O)--(A) arc (0:180:{\\x} and {\\y});
 \\foreach \\diem in {A,S,O} \\fill (\\diem) circle (1pt);
-\\end{tikzpicture}`
-}, {
-    cat: "Khối Tròn Xoay",
-    name: "Khối Nón · Khối Nón Có Khoảng Cách Từ Tâm",
-    code: `\\begin{tikzpicture}[scale=1, font=\\footnotesize, line join=round, line cap=round, >=stealth]
+\\end{tikzpicture}`},{cat:"Khối Tròn Xoay",name:"Khối Nón · Khối Nón Có Khoảng Cách Từ Tâm",code:`\\begin{tikzpicture}[scale=1, font=\\footnotesize, line join=round, line cap=round, >=stealth]
 \\def\\x{3}
 \\pgfmathsetmacro{\\y}{\\x/4}
 \\def\\h{5}
@@ -1149,11 +962,7 @@ const t = [{
 \\foreach \\diem in {A,S,O,I,H,B} \\fill (\\diem) circle (1pt);
 \\newcommand{\\gocv}[4][black]{\\draw[#1] ($(#3)!5pt!(#2)$)--($(#3)!2!($($(#3)!5pt!(#2)$)!.5!($(#3)!5pt!(#4)$)$)$)--($(#3)!5pt!(#4)$);}
 \\gocv{O}{H}{I}\\gocv{O}{I}{A}
-\\end{tikzpicture}`
-}, {
-    cat: "Khối Tròn Xoay",
-    name: "Khối Nón · Sợi dây quanh nón",
-    code: `\\documentclass[11pt,a4paper,openany]{extbook}
+\\end{tikzpicture}`},{cat:"Khối Tròn Xoay",name:"Khối Nón · Sợi dây quanh nón",code:`\\documentclass[11pt,a4paper,openany]{extbook}
 \\usepackage[utf8]{vietnam}
 \\usepackage{tikz,tikz-3dplot,tkz-tab,tkz-linknodes}
 \\usepackage{xcolor}
@@ -1202,11 +1011,7 @@ const t = [{
 \\coordinate (P\\k) at ($(S)!\\k/4.13!(I)$);
 \\fill (P\\k) circle (1pt) node[below left]{$\\x$};}
 \\end{tikzpicture}
-\\end{document}`
-}, {
-    cat: "Khối Tròn Xoay",
-    name: "Khối Trụ · Khối Trụ",
-    code: `\\begin{tikzpicture}[scale=1, font=\\footnotesize, line join=round, line cap=round, >=stealth]
+\\end{document}`},{cat:"Khối Tròn Xoay",name:"Khối Trụ · Khối Trụ",code:`\\begin{tikzpicture}[scale=1, font=\\footnotesize, line join=round, line cap=round, >=stealth]
 \\def\\x{2.5} % Bán kính trụ lớn
 \\pgfmathsetmacro{\\y}{\\x/4} % Bán kính trục bé
 \\def\\h{5} % Chiều cao
@@ -1217,22 +1022,14 @@ const t = [{
 \\draw (A) arc (0:-180:{\\x} and {\\y})--($(A')!2!(O')$) arc (180:0:{\\x} and {\\y}) arc (0:-180:{\\x} and {\\y}) (A)--(A')--(O');
 \\draw[dashed] (O')--(O)--(A) arc (0:180:{\\x} and {\\y});
 \\foreach \\diem in {A,A',O,O'} \\fill (\\diem) circle (1pt);
-\\end{tikzpicture}`
-}, {
-    cat: "Khối Tròn Xoay",
-    name: "Khối Cầu · Khối Cầu",
-    code: `\\begin{tikzpicture}[scale=1, font=\\footnotesize, line join=round, line cap=round, >=stealth]
+\\end{tikzpicture}`},{cat:"Khối Tròn Xoay",name:"Khối Cầu · Khối Cầu",code:`\\begin{tikzpicture}[scale=1, font=\\footnotesize, line join=round, line cap=round, >=stealth]
 \\def\\R{2.5} % Bán kính
 \\coordinate[label=left:$O$] (O) at (0,0);
 \\coordinate[label=right:$A$] (A) at (\\R,0);
 \\draw (O) circle (\\R) (A) arc (0:-180: {\\R} and {\\R/3});
 \\draw[dashed] (O)--(A) arc (0:180: {\\R} and {\\R/3});
 \\foreach \\diem in {A,O} \\fill (\\diem) circle (1pt);
-\\end{tikzpicture}`
-}, {
-    cat: "Khối Tròn Xoay",
-    name: "Khối Cầu · Mặt phẳng không cắt mặt cầu",
-    code: `\\begin{tikzpicture}[line join=round, line cap=round,thick]
+\\end{tikzpicture}`},{cat:"Khối Tròn Xoay",name:"Khối Cầu · Mặt phẳng không cắt mặt cầu",code:`\\begin{tikzpicture}[line join=round, line cap=round,thick]
 \\def\\R{5}
 \\def\\h{2}
 \\pgfmathsetmacro\\a{sqrt(\\R^2-\\h^2)}
@@ -1244,11 +1041,7 @@ const t = [{
 \\draw (O) circle (\\R cm)
 (A) arc (-180:0:\\a cm and \\b cm);
 \\foreach \\i/\\g in {I/-90,O/90}{\\draw[fill=white](\\i) circle (1.5pt) ($(\\i)+(\\g:3mm)$) node[scale=1]{$\\i$};}
-\\end{tikzpicture}`
-}, {
-    cat: "Khối Tròn Xoay",
-    name: "Khối Cầu · Mặt phẳng tiếp xúc mặt cầu",
-    code: `\\begin{tikzpicture}[declare function={%
+\\end{tikzpicture}`},{cat:"Khối Tròn Xoay",name:"Khối Cầu · Mặt phẳng tiếp xúc mặt cầu",code:`\\begin{tikzpicture}[declare function={%
 R=2;lambda=0;theta=65;
 a=117.5;x(\\a)=r*cos(\\a);y(\\a)=r*sin(\\a);
 r=R*cos(lambda);h=-R*sin(lambda);
@@ -1286,11 +1079,7 @@ coordinate(j) at(intersection-2);
 \\shade[ball color=black](H) circle(1.5pt) node[shift={(30:8pt)}]{$H$};
 %
 ode at(H)[below=1cm]{\\textit{có $1$ điểm chung}};
-\\end{tikzpicture}`
-}, {
-    cat: "Khối Tròn Xoay",
-    name: "Khối Cầu · Mặt phẳng cắt mặt cầu",
-    code: `\\begin{tikzpicture}[scale=1,line width=0.5pt, font=\\footnotesize, line join=round, line cap=round, >=stealth]
+\\end{tikzpicture}`},{cat:"Khối Tròn Xoay",name:"Khối Cầu · Mặt phẳng cắt mặt cầu",code:`\\begin{tikzpicture}[scale=1,line width=0.5pt, font=\\footnotesize, line join=round, line cap=round, >=stealth]
 \\draw[fill=black](0,0)coordinate(I) circle(1pt) node[above left]{$O$};
 \\draw[fill=black](0,-0.9)coordinate(H) circle(1pt);
 \\node at(0,-0.9)[left]{$H$};
@@ -1314,11 +1103,7 @@ ode at(H)[below=1cm]{\\textit{có $1$ điểm chung}};
 \\draw(-2.1,-1.5)..controls(-1.95,-1.1)..(-2.34,-1.05);
 %
 ode at(H)[below=1.2cm]{\\textit{có vô số điểm chung}};
-\\end{tikzpicture}`
-}, {
-    cat: "Khối Tròn Xoay",
-    name: "Khối Cầu · 2 Elip trong cầu",
-    code: `\\begin{tikzpicture}[scale=1, font=\\footnotesize, line join=round, line cap=round, >=stealth]
+\\end{tikzpicture}`},{cat:"Khối Tròn Xoay",name:"Khối Cầu · 2 Elip trong cầu",code:`\\begin{tikzpicture}[scale=1, font=\\footnotesize, line join=round, line cap=round, >=stealth]
 \\def\\R{2.5}
 \\coordinate(O) at (0,0);
 \\coordinate(A) at (\\R,0);
@@ -1337,206 +1122,22 @@ ode at(H)[below=1.2cm]{\\textit{có vô số điểm chung}};
 \\draw[dashed] (K) arc (0:180:1.76cm and .125cm);
 \\draw (K) arc (0:-180:1.76cm and .125cm);
 \\foreach \\diem in {A,M,O,C,D} \\fill (\\diem) circle (1pt);
-\\end{tikzpicture}`
-}, {
-    cat: "Các lệnh cơ bản",
-    name: "Các loại điểm · Fill 1 điểm",
-    code: "\\fill (0,0) circle (1pt) node[above]{$O$}; % Vẽ một điểm tại tọa độ (0,0) với kích thước nhỏ (1pt) và gắn nhãn 'O' phía trên điểm."
-}, {
-    cat: "Các lệnh cơ bản",
-    name: "Các loại điểm · Fill nhiều điểm",
-    code: "\\foreach \\x in {-3,...,10} \\fill (\\x,0) node[above]{\\x} circle (1pt); % Vẽ nhiều điểm trên trục x từ -3 đến 10, mỗi điểm có nhãn phía trên."
-}, {
-    cat: "Các lệnh cơ bản",
-    name: "Các loại điểm · Patch điểm có vòng tròn ngoài",
-    code: "\\path (-1,0) node[circle,draw,inner sep=2pt] (S1) {$ S_1 $}; % Vẽ một điểm tại tọa độ (-1,0) với vòng tròn bao quanh và gắn nhãn 'S1'."
-}, {
-    cat: "Các lệnh cơ bản",
-    name: "Các loại điểm · Điểm vị tự",
-    code: "\\coordinate (M) at ($(A)!0.5!(B)$); % Định nghĩa điểm M là trung điểm của đoạn thẳng AB."
-}, {
-    cat: "Các lệnh cơ bản",
-    name: "Các loại điểm · Điểm vị tự và quay",
-    code: "\\coordinate (B1) at ($(A)!1!60:(B)$); % Định nghĩa điểm B1 là điểm quay của B quanh A một góc 60 độ."
-}, {
-    cat: "Các lệnh cơ bản",
-    name: "Các loại điểm · Điểm thuộc Elip",
-    code: "\\coordinate (A) at ($(0,0)+(30:3cm and 1cm)$); % Định nghĩa điểm A trên elip với bán kính ngang 3cm và bán kính dọc 1cm, góc 30 độ từ tâm."
-}, {
-    cat: "Các lệnh cơ bản",
-    name: "Các loại điểm · Điểm thuộc đường tròn",
-    code: "\\coordinate (A) at ($(0,0)+(30:3cm)$); % Định nghĩa điểm A trên đường tròn bán kính 3cm, góc 30 độ từ tâm."
-}, {
-    cat: "Các lệnh cơ bản",
-    name: "Các loại điểm · Định nghĩa điểm",
-    code: "\\coordinate[label=below left:$A$] (A) at (0,0); % Định nghĩa điểm A tại tọa độ (0,0) với nhãn phía dưới bên trái."
-}, {
-    cat: "Các lệnh cơ bản",
-    name: "Các loại điểm · Điểm có đường kính lớn",
-    code: "\\fill (1,1) circle (3pt) node[below]{$B$}; % Vẽ một điểm tại tọa độ (1,1) với kích thước lớn hơn (3pt) và gắn nhãn 'B' phía dưới điểm."
-}, {
-    cat: "Các lệnh cơ bản",
-    name: "Các loại điểm · Điểm trên đoạn thẳng chia đoạn tỉ lệ",
-    code: "\\coordinate (C) at ($(A)!0.3!(B)$); % Định nghĩa điểm C chia đoạn AB theo tỉ lệ 3:7."
-}, {
-    cat: "Các lệnh cơ bản",
-    name: "Các loại điểm · Điểm ở góc phần tư",
-    code: "\\coordinate (D) at (2,2); % Định nghĩa điểm D tại tọa độ (2,2) trong góc phần tư thứ nhất."
-}, {
-    cat: "Các lệnh cơ bản",
-    name: "Các loại điểm · Điểm có nhãn nghiêng",
-    code: "\\node[above right,rotate=45] at (3,3) {E}; % Định nghĩa điểm E tại tọa độ (3,3) với nhãn nghiêng 45 độ."
-}, {
-    cat: "Các lệnh cơ bản",
-    name: "Các loại điểm · Điểm có màu sắc",
-    code: "\\fill[red] (4,4) circle (2pt) node[below]{$F$}; % Vẽ một điểm tại tọa độ (4,4) với kích thước 2pt, màu đỏ và gắn nhãn 'F' phía dưới điểm."
-}, {
-    cat: "Các lệnh cơ bản",
-    name: "Các loại điểm · Điểm di chuyển được",
-    code: "\\node[draw,circle,inner sep=1pt] (G) at (5,5) {G}; % Vẽ một điểm tại tọa độ (5,5) với vòng tròn bao quanh và gắn nhãn 'G'."
-}, {
-    cat: "Các lệnh cơ bản",
-    name: "Các loại điểm · Điểm dạng mũi tên",
-    code: "\\draw[->] (0,0) -- (6,6) node[above]{$H$}; % Vẽ một mũi tên từ gốc tọa độ (0,0) đến điểm (6,6) và gắn nhãn 'H' phía trên."
-}, {
-    cat: "Các lệnh cơ bản",
-    name: "Các loại đường cong · Đường thẳng",
-    code: "\\draw (0,0) -- (2,2); % Vẽ một đường thẳng từ điểm (0,0) đến điểm (2,2)."
-}, {
-    cat: "Các lệnh cơ bản",
-    name: "Các loại đường cong · Đường gấp khúc",
-    code: "\\draw (0,0) -- (1,2) -- (2,0); % Vẽ một đường gấp khúc đi qua các điểm (0,0), (1,2) và (2,0)."
-}, {
-    cat: "Các lệnh cơ bản",
-    name: "Các loại đường cong · Đường cong bậc hai (parabola)",
-    code: "\\draw (0,0) parabola (2,2); % Vẽ một đường cong parabol từ điểm (0,0) đến điểm (2,2)."
-}, {
-    cat: "Các lệnh cơ bản",
-    name: "Các loại đường cong · Đường cong Bezier",
-    code: "\\draw (0,0) .. controls (1,2) and (2,1) .. (3,3); % Vẽ một đường cong Bezier từ điểm (0,0) đến điểm (3,3) với các điểm kiểm soát (1,2) và (2,1)."
-}, {
-    cat: "Các lệnh cơ bản",
-    name: "Các loại đường cong · Đường tròn",
-    code: "\\draw (0,0) circle (2cm); % Vẽ một đường tròn với tâm tại điểm (0,0) và bán kính 2cm."
-}, {
-    cat: "Các lệnh cơ bản",
-    name: "Các loại đường cong · Cung tròn",
-    code: "\\draw (0,0) arc (0:180:2cm); % Vẽ một cung tròn từ góc 0 độ đến 180 độ với bán kính 2cm."
-}, {
-    cat: "Các lệnh cơ bản",
-    name: "Các loại đường cong · Đường Elip",
-    code: "\\draw (0,0) ellipse (3cm and 1.5cm); % Vẽ một elip với bán trục ngang 3cm và bán trục dọc 1.5cm."
-}, {
-    cat: "Các lệnh cơ bản",
-    name: "Các loại đường cong · Elip nghiêng",
-    code: "\\draw[rotate around={30:(0,0)}] (0,0) ellipse (3cm and 1.5cm); % Vẽ một elip nghiêng với bán trục ngang 3cm và bán trục dọc 1.5cm, nghiêng 30 độ quanh tâm."
-}, {
-    cat: "Các lệnh cơ bản",
-    name: "Các loại đường cong · Đường cong bậc ba (cubic Bezier)",
-    code: "\\draw (0,0) .. controls (1,2) and (3,2) .. (4,0); % Vẽ một đường cong bậc ba từ điểm (0,0) đến điểm (4,0) với các điểm kiểm soát (1,2) và (3,2)."
-}, {
-    cat: "Các lệnh cơ bản",
-    name: "Các loại đường cong · Đường cong bậc bốn (quartic Bezier)",
-    code: "\\draw (0,0) .. controls (1,2) and (2,2) .. (3,0) .. controls (4,-2) and (5,-2) .. (6,0); % Vẽ một đường cong bậc bốn từ điểm (0,0) đến điểm (6,0) với các điểm kiểm soát (1,2), (2,2), (4,-2) và (5,-2)."
-}, {
-    cat: "Các lệnh cơ bản",
-    name: "Các loại đường cong · Đường cong đóng",
-    code: "\\draw (0,0) .. controls (1,2) and (2,2) .. (3,0) -- cycle; % Vẽ một đường cong đóng từ điểm (0,0) đến điểm (3,0) và quay lại điểm ban đầu."
-}, {
-    cat: "Các lệnh cơ bản",
-    name: "Các loại đường cong · Đường cong bẻ",
-    code: "\\draw (0,0) parabola bend (1.5,2) (3,0); % Vẽ đường cong parabol đi qua (0,0), đỉnh bẻ tại (1.5,2) và kết thúc tại (3,0)."
-}, {
-    cat: "Các lệnh cơ bản",
-    name: "Các loại đường cong · Đường đứt",
-    code: "\\draw[dashed] (0,0) -- (2,2); % Vẽ một đường thẳng đứt từ điểm (0,0) đến điểm (2,2)."
-}, {
-    cat: "Các lệnh cơ bản",
-    name: "Các loại đường cong · Đường liền",
-    code: "\\draw[solid] (0,0) -- (2,2); % Vẽ một đường thẳng liền từ điểm (0,0) đến điểm (2,2)."
-}, {
-    cat: "Các lệnh cơ bản",
-    name: "Các loại đường cong · Đường cong dạng parabol bẻ",
-    code: "\\draw (0,0) parabola bend (1,2) (2,0); % Vẽ một đường cong parabol từ điểm (0,0) bẻ tại (1,2) và đến điểm (2,0)."
-}, {
-    cat: "Các lệnh cơ bản",
-    name: "Các loại đường cong · Bend left",
-    code: "\\draw (0,0) to[bend left] (2,2); % Vẽ một đường cong bẻ trái từ điểm (0,0) đến điểm (2,2)."
-}, {
-    cat: "Các lệnh cơ bản",
-    name: "Các loại đường cong · Bend right",
-    code: "\\draw (0,0) to[bend right] (2,2); % Vẽ một đường cong bẻ phải từ điểm (0,0) đến điểm (2,2)."
-}, {
-    cat: "Các lệnh cơ bản",
-    name: "Trục Số · Gạch đứng",
-    code: "\\path[pattern=vertical lines] (-4,-3pt) rectangle (-2,3pt); % Tô màu vùng từ -4 đến -2 bằng các đường gạch đứng."
-}, {
-    cat: "Các lệnh cơ bản",
-    name: "Trục Số · Trục Số",
-    code: "\\draw[->] (-4,0) -- (4,0); % Vẽ trục số đơn giản với mũi tên chỉ hướng từ -4 đến 4."
-}, {
-    cat: "Các lệnh cơ bản",
-    name: "Trục Số · Gạch chéo phải",
-    code: "\\path[pattern=north east lines] (-4,-3pt) rectangle (-2,3pt); % Tô màu vùng từ -4 đến -2 bằng các đường gạch chéo hướng đông bắc."
-}, {
-    cat: "Các lệnh cơ bản",
-    name: "Trục Số · Gạch chéo trái",
-    code: "\\path[pattern=north west lines] (1,-3pt) rectangle (4,3pt); % Tô màu vùng từ 1 đến 4 bằng các đường gạch chéo hướng tây bắc."
-}, {
-    cat: "Các lệnh cơ bản",
-    name: "Trục Số · Trục Số với dấu )",
-    code: `\\draw[->] (-4,0) -- (4,0); % Vẽ trục số đơn giản với mũi tên chỉ hướng từ -4 đến 4.
-\\node at (4,0) [right] {)}; % Thêm dấu ) tại đầu mút phải.`
-}, {
-    cat: "Các lệnh cơ bản",
-    name: "Trục Số · Trục Số với dấu ]",
-    code: `\\draw[->] (-4,0) -- (4,0); % Vẽ trục số đơn giản với mũi tên chỉ hướng từ -4 đến 4.
-\\node at (4,0) [right] {]}; % Thêm dấu ] tại đầu mút phải.`
-}, {
-    cat: "Các lệnh cơ bản",
-    name: "Trục Số · Trục Số với dấu (",
-    code: `\\draw[->] (-4,0) -- (4,0); % Vẽ trục số đơn giản với mũi tên chỉ hướng từ -4 đến 4.
-\\node at (-4,0) [left] {(}; % Thêm dấu ( tại đầu mút trái.`
-}, {
-    cat: "Các lệnh cơ bản",
-    name: "Trục Số · Trục Số với dấu [",
-    code: `\\draw[->] (-4,0) -- (4,0); % Vẽ trục số đơn giản với mũi tên chỉ hướng từ -4 đến 4.
-\\node at (-4,0) [left] {[}; % Thêm dấu [ tại đầu mút trái.`
-}, {
-    cat: "Các lệnh cơ bản",
-    name: "Ký Hiệu Góc · Đánh dấu góc theo clip",
-    code: `\\clip (A) -- (B) -- (C); % Cắt hình theo tam giác ABC.
+\\end{tikzpicture}`},{cat:"Các lệnh cơ bản",name:"Các loại điểm · Fill 1 điểm",code:"\\fill (0,0) circle (1pt) node[above]{$O$}; % Vẽ một điểm tại tọa độ (0,0) với kích thước nhỏ (1pt) và gắn nhãn 'O' phía trên điểm."},{cat:"Các lệnh cơ bản",name:"Các loại điểm · Fill nhiều điểm",code:"\\foreach \\x in {-3,...,10} \\fill (\\x,0) node[above]{\\x} circle (1pt); % Vẽ nhiều điểm trên trục x từ -3 đến 10, mỗi điểm có nhãn phía trên."},{cat:"Các lệnh cơ bản",name:"Các loại điểm · Patch điểm có vòng tròn ngoài",code:"\\path (-1,0) node[circle,draw,inner sep=2pt] (S1) {$ S_1 $}; % Vẽ một điểm tại tọa độ (-1,0) với vòng tròn bao quanh và gắn nhãn 'S1'."},{cat:"Các lệnh cơ bản",name:"Các loại điểm · Điểm vị tự",code:"\\coordinate (M) at ($(A)!0.5!(B)$); % Định nghĩa điểm M là trung điểm của đoạn thẳng AB."},{cat:"Các lệnh cơ bản",name:"Các loại điểm · Điểm vị tự và quay",code:"\\coordinate (B1) at ($(A)!1!60:(B)$); % Định nghĩa điểm B1 là điểm quay của B quanh A một góc 60 độ."},{cat:"Các lệnh cơ bản",name:"Các loại điểm · Điểm thuộc Elip",code:"\\coordinate (A) at ($(0,0)+(30:3cm and 1cm)$); % Định nghĩa điểm A trên elip với bán kính ngang 3cm và bán kính dọc 1cm, góc 30 độ từ tâm."},{cat:"Các lệnh cơ bản",name:"Các loại điểm · Điểm thuộc đường tròn",code:"\\coordinate (A) at ($(0,0)+(30:3cm)$); % Định nghĩa điểm A trên đường tròn bán kính 3cm, góc 30 độ từ tâm."},{cat:"Các lệnh cơ bản",name:"Các loại điểm · Định nghĩa điểm",code:"\\coordinate[label=below left:$A$] (A) at (0,0); % Định nghĩa điểm A tại tọa độ (0,0) với nhãn phía dưới bên trái."},{cat:"Các lệnh cơ bản",name:"Các loại điểm · Điểm có đường kính lớn",code:"\\fill (1,1) circle (3pt) node[below]{$B$}; % Vẽ một điểm tại tọa độ (1,1) với kích thước lớn hơn (3pt) và gắn nhãn 'B' phía dưới điểm."},{cat:"Các lệnh cơ bản",name:"Các loại điểm · Điểm trên đoạn thẳng chia đoạn tỉ lệ",code:"\\coordinate (C) at ($(A)!0.3!(B)$); % Định nghĩa điểm C chia đoạn AB theo tỉ lệ 3:7."},{cat:"Các lệnh cơ bản",name:"Các loại điểm · Điểm ở góc phần tư",code:"\\coordinate (D) at (2,2); % Định nghĩa điểm D tại tọa độ (2,2) trong góc phần tư thứ nhất."},{cat:"Các lệnh cơ bản",name:"Các loại điểm · Điểm có nhãn nghiêng",code:"\\node[above right,rotate=45] at (3,3) {E}; % Định nghĩa điểm E tại tọa độ (3,3) với nhãn nghiêng 45 độ."},{cat:"Các lệnh cơ bản",name:"Các loại điểm · Điểm có màu sắc",code:"\\fill[red] (4,4) circle (2pt) node[below]{$F$}; % Vẽ một điểm tại tọa độ (4,4) với kích thước 2pt, màu đỏ và gắn nhãn 'F' phía dưới điểm."},{cat:"Các lệnh cơ bản",name:"Các loại điểm · Điểm di chuyển được",code:"\\node[draw,circle,inner sep=1pt] (G) at (5,5) {G}; % Vẽ một điểm tại tọa độ (5,5) với vòng tròn bao quanh và gắn nhãn 'G'."},{cat:"Các lệnh cơ bản",name:"Các loại điểm · Điểm dạng mũi tên",code:"\\draw[->] (0,0) -- (6,6) node[above]{$H$}; % Vẽ một mũi tên từ gốc tọa độ (0,0) đến điểm (6,6) và gắn nhãn 'H' phía trên."},{cat:"Các lệnh cơ bản",name:"Các loại đường cong · Đường thẳng",code:"\\draw (0,0) -- (2,2); % Vẽ một đường thẳng từ điểm (0,0) đến điểm (2,2)."},{cat:"Các lệnh cơ bản",name:"Các loại đường cong · Đường gấp khúc",code:"\\draw (0,0) -- (1,2) -- (2,0); % Vẽ một đường gấp khúc đi qua các điểm (0,0), (1,2) và (2,0)."},{cat:"Các lệnh cơ bản",name:"Các loại đường cong · Đường cong bậc hai (parabola)",code:"\\draw (0,0) parabola (2,2); % Vẽ một đường cong parabol từ điểm (0,0) đến điểm (2,2)."},{cat:"Các lệnh cơ bản",name:"Các loại đường cong · Đường cong Bezier",code:"\\draw (0,0) .. controls (1,2) and (2,1) .. (3,3); % Vẽ một đường cong Bezier từ điểm (0,0) đến điểm (3,3) với các điểm kiểm soát (1,2) và (2,1)."},{cat:"Các lệnh cơ bản",name:"Các loại đường cong · Đường tròn",code:"\\draw (0,0) circle (2cm); % Vẽ một đường tròn với tâm tại điểm (0,0) và bán kính 2cm."},{cat:"Các lệnh cơ bản",name:"Các loại đường cong · Cung tròn",code:"\\draw (0,0) arc (0:180:2cm); % Vẽ một cung tròn từ góc 0 độ đến 180 độ với bán kính 2cm."},{cat:"Các lệnh cơ bản",name:"Các loại đường cong · Đường Elip",code:"\\draw (0,0) ellipse (3cm and 1.5cm); % Vẽ một elip với bán trục ngang 3cm và bán trục dọc 1.5cm."},{cat:"Các lệnh cơ bản",name:"Các loại đường cong · Elip nghiêng",code:"\\draw[rotate around={30:(0,0)}] (0,0) ellipse (3cm and 1.5cm); % Vẽ một elip nghiêng với bán trục ngang 3cm và bán trục dọc 1.5cm, nghiêng 30 độ quanh tâm."},{cat:"Các lệnh cơ bản",name:"Các loại đường cong · Đường cong bậc ba (cubic Bezier)",code:"\\draw (0,0) .. controls (1,2) and (3,2) .. (4,0); % Vẽ một đường cong bậc ba từ điểm (0,0) đến điểm (4,0) với các điểm kiểm soát (1,2) và (3,2)."},{cat:"Các lệnh cơ bản",name:"Các loại đường cong · Đường cong bậc bốn (quartic Bezier)",code:"\\draw (0,0) .. controls (1,2) and (2,2) .. (3,0) .. controls (4,-2) and (5,-2) .. (6,0); % Vẽ một đường cong bậc bốn từ điểm (0,0) đến điểm (6,0) với các điểm kiểm soát (1,2), (2,2), (4,-2) và (5,-2)."},{cat:"Các lệnh cơ bản",name:"Các loại đường cong · Đường cong đóng",code:"\\draw (0,0) .. controls (1,2) and (2,2) .. (3,0) -- cycle; % Vẽ một đường cong đóng từ điểm (0,0) đến điểm (3,0) và quay lại điểm ban đầu."},{cat:"Các lệnh cơ bản",name:"Các loại đường cong · Đường cong bẻ",code:"\\draw (0,0) parabola bend (1.5,2) (3,0); % Vẽ đường cong parabol đi qua (0,0), đỉnh bẻ tại (1.5,2) và kết thúc tại (3,0)."},{cat:"Các lệnh cơ bản",name:"Các loại đường cong · Đường đứt",code:"\\draw[dashed] (0,0) -- (2,2); % Vẽ một đường thẳng đứt từ điểm (0,0) đến điểm (2,2)."},{cat:"Các lệnh cơ bản",name:"Các loại đường cong · Đường liền",code:"\\draw[solid] (0,0) -- (2,2); % Vẽ một đường thẳng liền từ điểm (0,0) đến điểm (2,2)."},{cat:"Các lệnh cơ bản",name:"Các loại đường cong · Đường cong dạng parabol bẻ",code:"\\draw (0,0) parabola bend (1,2) (2,0); % Vẽ một đường cong parabol từ điểm (0,0) bẻ tại (1,2) và đến điểm (2,0)."},{cat:"Các lệnh cơ bản",name:"Các loại đường cong · Bend left",code:"\\draw (0,0) to[bend left] (2,2); % Vẽ một đường cong bẻ trái từ điểm (0,0) đến điểm (2,2)."},{cat:"Các lệnh cơ bản",name:"Các loại đường cong · Bend right",code:"\\draw (0,0) to[bend right] (2,2); % Vẽ một đường cong bẻ phải từ điểm (0,0) đến điểm (2,2)."},{cat:"Các lệnh cơ bản",name:"Trục Số · Gạch đứng",code:"\\path[pattern=vertical lines] (-4,-3pt) rectangle (-2,3pt); % Tô màu vùng từ -4 đến -2 bằng các đường gạch đứng."},{cat:"Các lệnh cơ bản",name:"Trục Số · Trục Số",code:"\\draw[->] (-4,0) -- (4,0); % Vẽ trục số đơn giản với mũi tên chỉ hướng từ -4 đến 4."},{cat:"Các lệnh cơ bản",name:"Trục Số · Gạch chéo phải",code:"\\path[pattern=north east lines] (-4,-3pt) rectangle (-2,3pt); % Tô màu vùng từ -4 đến -2 bằng các đường gạch chéo hướng đông bắc."},{cat:"Các lệnh cơ bản",name:"Trục Số · Gạch chéo trái",code:"\\path[pattern=north west lines] (1,-3pt) rectangle (4,3pt); % Tô màu vùng từ 1 đến 4 bằng các đường gạch chéo hướng tây bắc."},{cat:"Các lệnh cơ bản",name:"Trục Số · Trục Số với dấu )",code:`\\draw[->] (-4,0) -- (4,0); % Vẽ trục số đơn giản với mũi tên chỉ hướng từ -4 đến 4.
+\\node at (4,0) [right] {)}; % Thêm dấu ) tại đầu mút phải.`},{cat:"Các lệnh cơ bản",name:"Trục Số · Trục Số với dấu ]",code:`\\draw[->] (-4,0) -- (4,0); % Vẽ trục số đơn giản với mũi tên chỉ hướng từ -4 đến 4.
+\\node at (4,0) [right] {]}; % Thêm dấu ] tại đầu mút phải.`},{cat:"Các lệnh cơ bản",name:"Trục Số · Trục Số với dấu (",code:`\\draw[->] (-4,0) -- (4,0); % Vẽ trục số đơn giản với mũi tên chỉ hướng từ -4 đến 4.
+\\node at (-4,0) [left] {(}; % Thêm dấu ( tại đầu mút trái.`},{cat:"Các lệnh cơ bản",name:"Trục Số · Trục Số với dấu [",code:`\\draw[->] (-4,0) -- (4,0); % Vẽ trục số đơn giản với mũi tên chỉ hướng từ -4 đến 4.
+\\node at (-4,0) [left] {[}; % Thêm dấu [ tại đầu mút trái.`},{cat:"Các lệnh cơ bản",name:"Ký Hiệu Góc · Đánh dấu góc theo clip",code:`\\clip (A) -- (B) -- (C); % Cắt hình theo tam giác ABC.
 \\draw (B) circle (1cm); % Vẽ đường tròn bán kính 1cm với tâm tại điểm B.
-\\draw ($(B)+(0.25,0)$) node[above right]{$(P)$}; % Thêm ký hiệu P tại vị trí dịch từ điểm B.`
-}, {
-    cat: "Các lệnh cơ bản",
-    name: "Ký Hiệu Góc · Ký hiệu vuông theo hbh",
-    code: `\\def\\t{.15} \\def\\g{90} % Định nghĩa khoảng cách t và góc g.
-\\draw (H) -- ++(\\g:\\t) -- ++(0:\\t) -- ++(-\\g:\\t); % Vẽ ký hiệu góc vuông tại điểm H.`
-}, {
-    cat: "Các lệnh cơ bản",
-    name: "Ký Hiệu Góc · Vẽ góc vuông",
-    code: `\\providecommand{\\gocv}[4][black]{\\draw[#1] ($(#3)!5pt!(#2)$) -- ($(#3)!2!($($(#3)!5pt!(#2)$)!.5!($(#3)!5pt!(#4)$)$)$) -- ($(#3)!5pt!(#4)$);} % Định nghĩa lệnh vẽ góc vuông với màu sắc tùy chọn.
+\\draw ($(B)+(0.25,0)$) node[above right]{$(P)$}; % Thêm ký hiệu P tại vị trí dịch từ điểm B.`},{cat:"Các lệnh cơ bản",name:"Ký Hiệu Góc · Ký hiệu vuông theo hbh",code:`\\def\\t{.15} \\def\\g{90} % Định nghĩa khoảng cách t và góc g.
+\\draw (H) -- ++(\\g:\\t) -- ++(0:\\t) -- ++(-\\g:\\t); % Vẽ ký hiệu góc vuông tại điểm H.`},{cat:"Các lệnh cơ bản",name:"Ký Hiệu Góc · Vẽ góc vuông",code:`\\providecommand{\\gocv}[4][black]{\\draw[#1] ($(#3)!5pt!(#2)$) -- ($(#3)!2!($($(#3)!5pt!(#2)$)!.5!($(#3)!5pt!(#4)$)$)$) -- ($(#3)!5pt!(#4)$);} % Định nghĩa lệnh vẽ góc vuông với màu sắc tùy chọn.
 \\coordinate (A) at (0,0);
 \\coordinate (B) at (3,0);
 \\coordinate (C) at (0,2);
 \\draw (B) -- (A) -- (C);
-\\gocv{B}{A}{C} % Sử dụng lệnh để vẽ góc vuông BAC.`
-}, {
-    cat: "Các lệnh cơ bản",
-    name: "Ký Hiệu Góc · Ký hiệu góc vuông AHD",
-    code: `\\coordinate (start) at ($(H)!5pt!(A)$); % Định nghĩa điểm bắt đầu tại H dịch 5pt về phía A.
+\\gocv{B}{A}{C} % Sử dụng lệnh để vẽ góc vuông BAC.`},{cat:"Các lệnh cơ bản",name:"Ký Hiệu Góc · Ký hiệu góc vuông AHD",code:`\\coordinate (start) at ($(H)!5pt!(A)$); % Định nghĩa điểm bắt đầu tại H dịch 5pt về phía A.
 \\coordinate (middle) at ($(H)!2!($($(H)!5pt!(A)$)!.5!($(H)!5pt!(D)$)$)$); % Định nghĩa điểm giữa tại trung điểm của đoạn nối H đến D.
 \\coordinate (end) at ($(H)!5pt!(D)$); % Định nghĩa điểm kết thúc tại H dịch 5pt về phía D.
-\\draw[black] (start) -- (middle) -- (end); % Vẽ ký hiệu góc vuông AHD với ba đoạn thẳng từ start đến middle và end.`
-}, {
-    cat: "Các lệnh cơ bản",
-    name: "Ký Hiệu Góc · Ký hiệu góc vuông ABC",
-    code: "\\draw[thin] ($(B)!0.2cm!(A)$) -- ($($(B)!0.2cm!(A)$) + ($(B)!0.2cm!(C)$) - (B)$) -- ($(B)!0.2cm!(C)$);"
-}, {
-    cat: "Các loại Bảng",
-    name: "Bảng Gạch Chéo",
-    code: `\\begin{tikzpicture}
+\\draw[black] (start) -- (middle) -- (end); % Vẽ ký hiệu góc vuông AHD với ba đoạn thẳng từ start đến middle và end.`},{cat:"Các lệnh cơ bản",name:"Ký Hiệu Góc · Ký hiệu góc vuông ABC",code:"\\draw[thin] ($(B)!0.2cm!(A)$) -- ($($(B)!0.2cm!(A)$) + ($(B)!0.2cm!(C)$) - (B)$) -- ($(B)!0.2cm!(C)$);"},{cat:"Các loại Bảng",name:"Bảng Gạch Chéo",code:`\\begin{tikzpicture}
 	% Kích thước cột và hàng
 	\\def\\colA{4.5cm}  % Cột đầu tiên rộng hơn
 	\\def\\colB{2.5cm}  % Cột thứ hai
@@ -1573,11 +1174,7 @@ ode at(H)[below=1.2cm]{\\textit{có vô số điểm chung}};
 	\\node at (\\colA + 0.5*\\colB, -2.5*\\rowH) {85};
 	\\node at (\\colA + \\colB + 0.5*\\colC, -2.5*\\rowH) {86};
 	
-\\end{tikzpicture}`
-}, {
-    cat: "Các loại Bảng",
-    name: "Bảng Tabular",
-    code: `\\begin{tabular}{|c|c|c|}
+\\end{tikzpicture}`},{cat:"Các loại Bảng",name:"Bảng Tabular",code:`\\begin{tabular}{|c|c|c|}
 \\hline
 A & B & C \\\\
 \\hline
@@ -1585,11 +1182,7 @@ A & B & C \\\\
 \\hline
 4 & 5 & 6 \\\\
 \\hline
-\\end{tabular}`
-}, {
-    cat: "Các loại Bảng",
-    name: "Bảng Tabularx-đều cột",
-    code: `\\begin{tabular}{|>{\\centering\\arraybackslash}p{2cm}|>{\\centering\\arraybackslash}p{2cm}|>{\\centering\\arraybackslash}p{2cm}|}
+\\end{tabular}`},{cat:"Các loại Bảng",name:"Bảng Tabularx-đều cột",code:`\\begin{tabular}{|>{\\centering\\arraybackslash}p{2cm}|>{\\centering\\arraybackslash}p{2cm}|>{\\centering\\arraybackslash}p{2cm}|}
 		\\hline
 		A & B & C \\\\
 		\\hline
@@ -1597,11 +1190,7 @@ A & B & C \\\\
 		\\hline
 		4 & 5 & 6 \\\\
 		\\hline
-	\\end{tabular}`
-}, {
-    cat: "Các loại Bảng",
-    name: "Bảng Longtable-đều cột",
-    code: `\\begin{longtable}{|>{\\centering\\arraybackslash}p{1cm}|>{\\centering\\arraybackslash}p{1cm}|>{\\centering\\arraybackslash}p{1cm}|}
+	\\end{tabular}`},{cat:"Các loại Bảng",name:"Bảng Longtable-đều cột",code:`\\begin{longtable}{|>{\\centering\\arraybackslash}p{1cm}|>{\\centering\\arraybackslash}p{1cm}|>{\\centering\\arraybackslash}p{1cm}|}
 		\\hline
 		A & B & C \\\\
 		\\hline
@@ -1609,11 +1198,7 @@ A & B & C \\\\
 		4 & 5 & 6 \\\\
 		7 & 8 & 9 \\\\
 		\\hline
-	\\end{longtable}`
-}, {
-    cat: "Các loại Bảng",
-    name: "Bảng với ghép dòng",
-    code: `\\begin{longtable}{|>{\\centering\\arraybackslash}p{1cm}|>{\\centering\\arraybackslash}p{1cm}|>{\\centering\\arraybackslash}p{1cm}|}
+	\\end{longtable}`},{cat:"Các loại Bảng",name:"Bảng với ghép dòng",code:`\\begin{longtable}{|>{\\centering\\arraybackslash}p{1cm}|>{\\centering\\arraybackslash}p{1cm}|>{\\centering\\arraybackslash}p{1cm}|}
 		\\hline
 		A & B & C \\\\
 		\\hline
@@ -1622,11 +1207,7 @@ A & B & C \\\\
 		\\hline
 		6 & 7 & 8 \\\\
 		\\hline
-	\\end{longtable}%\\multirow{2}{*}{10}: Gộp hai hàng (2 rows) trong cùng một ô và đặt giá trị 10`
-}, {
-    cat: "Các loại Bảng",
-    name: "Bảng với ghép cột",
-    code: `\\documentclass[11pt,a4paper,openany]{extbook}
+	\\end{longtable}%\\multirow{2}{*}{10}: Gộp hai hàng (2 rows) trong cùng một ô và đặt giá trị 10`},{cat:"Các loại Bảng",name:"Bảng với ghép cột",code:`\\documentclass[11pt,a4paper,openany]{extbook}
 \\usepackage[utf8]{vietnam}
 \\usepackage{array} % Để sử dụng định dạng cột tùy chỉnh
 \\usepackage{longtable} % Sử dụng gói longtable để tạo bảng dài có thể kéo dài qua nhiều trang
@@ -1643,11 +1224,7 @@ A & B & C \\\\
 	4 & 5 & 6 \\\\
 	\\hline
 \\end{longtable}
-\\end{document}`
-}, {
-    cat: "Các loại Bảng",
-    name: "Bảng với Tô Màu Ô",
-    code: `\\begin{longtable}{|>{\\centering\\arraybackslash}p{1cm}|>{\\centering\\arraybackslash}p{1cm}|>{\\centering\\arraybackslash}p{1cm}|}
+\\end{document}`},{cat:"Các loại Bảng",name:"Bảng với Tô Màu Ô",code:`\\begin{longtable}{|>{\\centering\\arraybackslash}p{1cm}|>{\\centering\\arraybackslash}p{1cm}|>{\\centering\\arraybackslash}p{1cm}|}
 	\\hline
 	\\cellcolor{red} A & B & C \\\\
 	\\hline
@@ -1655,11 +1232,7 @@ A & B & C \\\\
 	\\hline
 	4 & 5 & \\cellcolor{green} 6 \\\\
 	\\hline
-\\end{longtable}`
-}, {
-    cat: "Các loại Bảng",
-    name: "Bảng với Caption",
-    code: `\\documentclass[11pt,a4paper,openany]{extbook}
+\\end{longtable}`},{cat:"Các loại Bảng",name:"Bảng với Caption",code:`\\documentclass[11pt,a4paper,openany]{extbook}
 \\usepackage[utf8]{vietnam}
 \\usepackage{array} % Để sử dụng định dạng cột tùy chỉnh
 \\usepackage{longtable} % Sử dụng gói longtable để tạo bảng dài có thể kéo dài qua nhiều trang
@@ -1683,11 +1256,7 @@ A & B & C \\\\
 		\\hline
 	\\end{longtable}
 	
-\\end{document}`
-}, {
-    cat: "Các loại sơ đồ tư duy",
-    name: "Sơ đồ cây 2x2t",
-    code: `\\begin{tikzpicture}[
+\\end{document}`},{cat:"Các loại sơ đồ tư duy",name:"Sơ đồ cây 2x2t",code:`\\begin{tikzpicture}[
     every node/.style={
         draw=blue, thick,
         rectangle, rounded corners,
@@ -1709,11 +1278,7 @@ A & B & C \\\\
     \\node (nA_nB) at (6,-6) {$...........$\\\\$P(\\overline{B}|\\overline{A})$};
     \\draw[draw=blue, thick, -latex] (nA) -- (nA_B);
     \\draw[draw=blue, thick, -latex] (nA) -- (nA_nB);
-\\end{tikzpicture}`
-}, {
-    cat: "Các loại sơ đồ tư duy",
-    name: "Sơ đồ cây 2x2x2c",
-    code: `\\begin{tikzpicture}[
+\\end{tikzpicture}`},{cat:"Các loại sơ đồ tư duy",name:"Sơ đồ cây 2x2x2c",code:`\\begin{tikzpicture}[
     every node/.style={
         draw=blue, thick,
         rectangle, rounded corners,
@@ -1767,11 +1332,7 @@ A & B & C \\\\
     \\node (nAnB_nC) at (10.5,-9) {$...........$\\\\$P(\\overline{C}|(\\overline{A},\\overline{B}))$};
     \\draw[draw=blue, thick, -latex, bend left=20] (nAnB) to (nAnB_C);
     \\draw[draw=blue, thick, -latex, bend right=20] (nAnB) to (nAnB_nC);
-\\end{tikzpicture}`
-}, {
-    cat: "Các loại sơ đồ tư duy",
-    name: "Sơ đồ cây 1",
-    code: `%\\usetikzlibrary{trees}
+\\end{tikzpicture}`},{cat:"Các loại sơ đồ tư duy",name:"Sơ đồ cây 1",code:`%\\usetikzlibrary{trees}
 \\begin{tikzpicture}
 		[
 		edge from parent fork down,
@@ -1790,11 +1351,7 @@ A & B & C \\\\
 		child {node {C}
 			child {node {C.1}}
 			child {node {C.2} edge from parent[->, draw, bend left=15]} };
-	\\end{tikzpicture}`
-}, {
-    cat: "Các loại sơ đồ tư duy",
-    name: "Sơ đồ cây 2",
-    code: `%\\usetikzlibrary{trees} %%thêm thư viện này
+	\\end{tikzpicture}`},{cat:"Các loại sơ đồ tư duy",name:"Sơ đồ cây 2",code:`%\\usetikzlibrary{trees} %%thêm thư viện này
 \\begin{tikzpicture}
 	[edge from parent fork down, sibling distance=8em, level distance=3em,
 	every node/.style={rounded corners},
@@ -1811,11 +1368,7 @@ A & B & C \\\\
 	child {node {Ý tưởng 3}
 		child {node {Chi tiết 3.1}}
 		child {node {Chi tiết 3.2}}};
-\\end{tikzpicture}`
-}, {
-    cat: "Các loại sơ đồ tư duy",
-    name: "Sơ đồ cây 3",
-    code: `\\usetikzlibrary{trees, positioning}
+\\end{tikzpicture}`},{cat:"Các loại sơ đồ tư duy",name:"Sơ đồ cây 3",code:`\\usetikzlibrary{trees, positioning}
 \\begin{tikzpicture}[
 	every node/.style={circle, draw, minimum size=1cm, fill=blue!30},
 	level 1/.style={sibling distance=6cm, level distance=3cm}, % Điều chỉnh khoảng cách cấp 1
@@ -1830,11 +1383,7 @@ A & B & C \\\\
 	child {node[fill=blue!30] (idea2) {B}
 		child {node[fill=green!30] {B.1}}
 		child {node[fill=green!30] {B.2}}};
-\\end{tikzpicture}`
-}, {
-    cat: "Các loại sơ đồ tư duy",
-    name: "Sơ đồ cây 4",
-    code: `%%\\usetikzlibrary{trees}
+\\end{tikzpicture}`},{cat:"Các loại sơ đồ tư duy",name:"Sơ đồ cây 4",code:`%%\\usetikzlibrary{trees}
 	\\begin{center}
 	\\begin{tikzpicture}[scale=0.65,
 		every node/.style={circle, draw, minimum size=1cm, fill=blue!30},
@@ -1860,11 +1409,7 @@ A & B & C \\\\
 				child {node[fill=yellow!30] {B.2.1}}
 				child {node[fill=yellow!30] {B.2.2}}}};
 	\\end{tikzpicture}
-	\\end{center}`
-}, {
-    cat: "Các loại sơ đồ tư duy",
-    name: "Sơ đồ cây 5",
-    code: `\\begin{tikzpicture}
+	\\end{center}`},{cat:"Các loại sơ đồ tư duy",name:"Sơ đồ cây 5",code:`\\begin{tikzpicture}
 		% Node styles
 		\\tikzstyle{main node} = [circle, draw, fill=blue!30]
 		\\tikzstyle{branch node} = [circle, draw, fill=green!30]
@@ -1884,11 +1429,7 @@ A & B & C \\\\
 			\\node[leaf node] (b\\i\\j) at (120*\\i-90 + 40*\\j-20:5cm) {Chi tiết \\i.\\j};
 			\\draw[->] (a\\i) -- (b\\i\\j);
 		}
-	\\end{tikzpicture}`
-}, {
-    cat: "Các loại sơ đồ tư duy",
-    name: "Sơ đồ cây 6",
-    code: `\\begin{tikzpicture}
+	\\end{tikzpicture}`},{cat:"Các loại sơ đồ tư duy",name:"Sơ đồ cây 6",code:`\\begin{tikzpicture}
 		[
 		grow=south,
 		level 1/.style={sibling distance=15em, level distance=10em},
@@ -1907,11 +1448,7 @@ A & B & C \\\\
 		child {node {Gốc C}
 			child {node {C.1}}
 			child {node {C.2} edge from parent[->, draw, bend right=20]} };
-	\\end{tikzpicture}`
-}, {
-    cat: "Các loại sơ đồ tư duy",
-    name: "Sơ đồ cây 7",
-    code: `\\begin{tikzpicture}
+	\\end{tikzpicture}`},{cat:"Các loại sơ đồ tư duy",name:"Sơ đồ cây 7",code:`\\begin{tikzpicture}
 		[
 		grow=east,
 		level 1/.style={sibling distance=15em, level distance=10em},
@@ -1930,8 +1467,4 @@ A & B & C \\\\
 		child {node {Gốc C}
 			child {node {C.1}}
 			child {node {C.2} edge from parent[->, draw, bend left=20]} };
-	\\end{tikzpicture}`
-}];
-export {
-    t as L
-};
+	\\end{tikzpicture}`}];export{t as L};
