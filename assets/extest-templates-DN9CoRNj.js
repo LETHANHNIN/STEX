@@ -1,4 +1,4 @@
-const n=`\\documentclass[aspectratio=169,11pt]{beamer}
+const n = `\\documentclass[aspectratio=169,11pt]{beamer}
 \\usepackage{iftex}
 \\ifPDFTeX\\usepackage[utf8]{vietnam}\\fi
 \\usepackage{amsmath,amssymb,tikz}
@@ -56,7 +56,8 @@ Công thức đúng với $n\\ge2$ khi $q=0$.
 \\end{alertblock}
 \\end{frame}
 \\end{document}
-`,e=`\\documentclass[aspectratio=169,12pt]{beamer}
+`,
+    e = `\\documentclass[aspectratio=169,12pt]{beamer}
 \\usepackage{iftex}
 \\ifPDFTeX\\usepackage[utf8]{vietnam}\\fi
 \\usepackage{amsmath,amssymb,tikz}
@@ -89,7 +90,8 @@ Giá trị của $\\displaystyle\\int_0^1 2x\\,\\mathrm dx$ bằng
 \\onslide<3->{\\medskip{\\color{xanhla}\\textbf{Lời giải.}} $\\displaystyle\\int_0^1 2x\\,\\mathrm dx=x^2\\Big|_0^1=1$.}
 \\end{frame}
 \\end{document}
-`,t=`\\documentclass[12pt,a4paper]{article}
+`,
+    t = `\\documentclass[12pt,a4paper]{article}
 \\usepackage[margin=0pt]{geometry}
 \\usepackage{amsmath}
 \\usepackage[do]{sangtex}
@@ -110,7 +112,8 @@ Giá trị của $\\displaystyle\\int_0^1 2x\\,\\mathrm dx$ bằng
 \\node[sangdam,font=\\Large] at ([yshift=4cm]current page.south) {Biên soạn: Nguyễn Văn A};
 \\end{tikzpicture}\\mbox{}
 \\end{document}
-`,i=`\\documentclass[12pt,a4paper]{article}
+`,
+    i = `\\documentclass[12pt,a4paper]{article}
 \\usepackage[margin=1.7cm,top=2cm]{geometry}
 \\usepackage{amsmath,amssymb,tikz,tkz-tab}
 \\usepackage[loigiai]{ex_test}
@@ -155,7 +158,8 @@ Tìm $m$ để hàm số $y=x^3-3mx+1$ có hai điểm cực trị.
 \\loigiai{$y'=3x^2-3m$ có hai nghiệm phân biệt khi và chỉ khi $m>0$.}
 \\end{bt}
 \\end{document}
-`,a=`\\documentclass[12pt,a4paper]{article}
+`,
+    a = `\\documentclass[12pt,a4paper]{article}
 \\usepackage[margin=1.7cm,top=2cm]{geometry}
 \\usepackage{amsmath,amssymb,tikz,tkz-tab}
 \\usepackage[loigiai]{ex_test}
@@ -195,7 +199,8 @@ Tính $I=\\tich{1}{2}\\left(2x+\\dfrac1x\\right)\\dx$.
 \\loigiai{$I=\\left(x^2+\\ln x\\right)\\Big|_1^2=3+\\ln2$.}
 \\end{bt}
 \\end{document}
-`,c=`\\documentclass[12pt,a4paper]{article}
+`,
+    c = `\\documentclass[12pt,a4paper]{article}
 \\usepackage{amsmath,amssymb,tikz,multicol}
 \\usepackage[top=1.5cm,bottom=1.7cm,left=1.7cm,right=1.5cm]{geometry}
 \\usepackage[dethi]{ex_test}   % đổi [dethi] ↔ [loigiai] để ẩn/hiện hướng dẫn chấm
@@ -272,7 +277,8 @@ Biết dừng lại đúng lúc để nhìn sâu vào bên trong, biết đi ti�
 
 \\sanghet
 \\end{document}
-`,o=`\\documentclass[12pt,a4paper]{article}
+`,
+    o = `\\documentclass[12pt,a4paper]{article}
 \\usepackage{amsmath,amssymb,tikz,multicol}
 \\usepackage[top=1.4cm,bottom=1.7cm,left=1.6cm,right=1.5cm]{geometry}
 \\usepackage[dethi]{ex_test}   % đổi [dethi] ↔ [loigiai] để ẩn/hiện lời giải
@@ -526,7 +532,8 @@ What can be inferred from the final sentence of the passage?
 % \\newpage\\centerline{\\bfseries BẢNG ĐÁP ÁN -- MÃ ĐỀ 1101}\\medskip
 % \\inputansbox[1]{10}{ans-en}
 \\end{document}
-`,h=`\\documentclass[14pt,a4paper,landscape]{extarticle}
+`,
+    h = `\\documentclass[14pt,a4paper,landscape]{extarticle}
 \\usepackage[margin=0pt]{geometry}
 \\usepackage{amsmath}
 \\usepackage[do]{sangtex}
@@ -555,7 +562,8 @@ Trần Quốc Bảo/12A2/Tiến bộ vượt bậc trong học tập}
 \\begin{document}
 \\foreach \\ten/\\lop/\\tt in \\danhsach {\\giaykhen{\\ten}{\\lop}{\\tt}}
 \\end{document}
-`,s=`\\documentclass[12pt,a4paper]{article}
+`,
+    s = `\\documentclass[12pt,a4paper]{article}
 \\usepackage{amsmath,amssymb,tikz,tkz-tab}
 \\usepackage[margin=1.6cm]{geometry}
 \\usepackage[dethi]{ex_test}
@@ -606,7 +614,8 @@ Một rạp hát có $20$ hàng ghế, hàng đầu có $15$ ghế, mỗi hàng 
 \\end{bt}
 \\sanghet
 \\end{document}
-`,g=`\\documentclass[12pt,a4paper]{article}
+`,
+    g = `\\documentclass[12pt,a4paper]{article}
 \\usepackage{amsmath,amssymb,tikz}
 \\usepackage[margin=2cm]{geometry}
 \\usepackage[dethi]{ex_test}
@@ -638,7 +647,8 @@ Một rạp hát có $20$ hàng ghế, hàng đầu có $15$ ghế, mỗi hàng 
 \\end{bt}
 \\sanghet
 \\end{document}
-`,r=`\\documentclass[12pt,a4paper]{article}
+`,
+    r = `\\documentclass[12pt,a4paper]{article}
 \\usepackage[margin=1.6cm]{geometry}
 \\usepackage{amsmath,amssymb,array,longtable}
 \\usepackage[den]{sangtex}
@@ -663,7 +673,8 @@ Một rạp hát có $20$ hàng ghế, hàng đầu có $15$ ghế, mỗi hàng 
  & Kết luận $(SAC)\\cap(SBD)=SO$ & 0,25\\\\ \\hline
 \\end{longtable}
 \\end{document}
-`,m=`\\documentclass[12pt,a4paper]{article}
+`,
+    m = `\\documentclass[12pt,a4paper]{article}
 \\usepackage[margin=1.8cm]{geometry}
 \\usepackage{amsmath,amssymb,array,longtable,enumitem}
 \\usepackage[xanh]{sangtex}
@@ -702,7 +713,8 @@ Máy chiếu, phiếu học tập, máy tính cầm tay.
 \\hoatdong{Hoạt động 4: Vận dụng}{giải quyết bài toán thực tế.}{}
 \\bangtochuc{Giao nhiệm vụ về nhà: bài toán trả góp.}{Bài làm của học sinh.}
 \\end{document}
-`,l=`\\documentclass[11pt,a4paper,landscape]{article}
+`,
+    l = `\\documentclass[11pt,a4paper,landscape]{article}
 \\usepackage[margin=1.3cm]{geometry}
 \\usepackage{amsmath,array,multirow,tabularx,colortbl}
 \\usepackage[ngoc]{sangtex}
@@ -736,7 +748,8 @@ Máy chiếu, phiếu học tập, máy tính cầm tay.
 \\end{tabularx}
 \\medskip\\noindent\\textit{NB: Nhận biết; TH: Thông hiểu; VD: Vận dụng.}
 \\end{document}
-`,u=`\\documentclass[12pt,a4paper]{article}
+`,
+    u = `\\documentclass[12pt,a4paper]{article}
 \\usepackage{amsmath,amssymb,tikz,tkz-tab,tkz-euclide}
 \\usepackage[margin=1.7cm]{geometry}
 \\usepackage[loigiai]{ex_test}
@@ -759,7 +772,8 @@ Máy chiếu, phiếu học tập, máy tính cầm tay.
 \\de{Đề số 1}{de1.tex}
 \\de{Đề số 2}{de2.tex}
 \\end{document}
-`,d=`\\documentclass[11pt,a4paper,landscape]{article}
+`,
+    d = `\\documentclass[11pt,a4paper,landscape]{article}
 \\usepackage{amsmath,amssymb,multicol}
 \\usepackage[margin=1.1cm]{geometry}
 \\usepackage[dethi]{ex_test}
@@ -798,7 +812,8 @@ Máy chiếu, phiếu học tập, máy tính cầm tay.
 \\deMuoiLam
 \\end{multicols}
 \\end{document}
-`,p=`\\documentclass[12pt,a4paper]{article}
+`,
+    p = `\\documentclass[12pt,a4paper]{article}
 \\usepackage[margin=1.6cm,top=1.8cm]{geometry}
 \\usepackage{amsmath,amssymb,tikz}
 \\usepackage[dethi]{ex_test}   % đổi [loigiai] để in bản đáp án cho giáo viên
@@ -837,7 +852,8 @@ Giá trị nhỏ nhất của hàm số $y=x^2-6x+11$ là
 \\sangmuc{Điều em còn băn khoăn}
 \\sangdong{4}
 \\end{document}
-`,b=`\\documentclass[11pt,a4paper]{article}
+`,
+    b = `\\documentclass[11pt,a4paper]{article}
 \\usepackage[margin=1cm]{geometry}
 \\usepackage{amsmath,tikz}
 \\usepackage[den]{sangtex}
@@ -877,7 +893,8 @@ a) & \\otron{Đ} & \\otron{S}\\\\ b) & \\otron{Đ} & \\otron{S}\\\\ c) & \\otron
 \\foreach \\d [count=\\i from 3] in {0,...,9} {\\foreach \\x in {0,...,3} \\node[draw,circle,inner sep=0pt,minimum size=4mm,font=\\tiny] at (\\x,\\i) {\\d};}
 \\end{tikzpicture}\\hfill}
 \\end{document}
-`,f=`\\documentclass[12pt,a4paper,openany]{report}
+`,
+    f = `\\documentclass[12pt,a4paper,openany]{report}
 \\usepackage[margin=2cm,top=2.2cm]{geometry}
 \\usepackage{amsmath,amssymb,tikz,tkz-tab}
 \\usepackage{titlesec}
@@ -922,7 +939,8 @@ Hàm số $y=\\dfrac{x+1}{x-1}$ nghịch biến trên
 Điểm cực đại và điểm cực tiểu gọi chung là điểm cực trị.
 \\end{sangdinhnghia}
 \\end{document}
-`,x=`\\documentclass[13pt,a4paper]{extreport}
+`,
+    x = `\\documentclass[13pt,a4paper]{extreport}
 \\usepackage[left=3cm,right=2cm,top=2cm,bottom=2cm]{geometry}
 \\usepackage{amsmath,amssymb,array,setspace,indentfirst,titlesec}
 \\usepackage[den]{sangtex}
@@ -969,7 +987,8 @@ Trình bày khái niệm năng lực mô hình hoá và quy trình mô hình ho�
 \\section{Kết luận}
 \\section{Kiến nghị}
 \\end{document}
-`,$=`\\documentclass[10pt,a4paper]{article}
+`,
+    $ = `\\documentclass[10pt,a4paper]{article}
 \\usepackage[margin=1cm]{geometry}
 \\usepackage{amsmath,amssymb,multicol}
 \\usepackage[cam]{sangtex}
@@ -1014,7 +1033,8 @@ Bayes: $\\Pb{B\\mid A}=\\dfrac{\\Pb B\\,\\Pb{A\\mid B}}{\\Pb A}$
 \\end{tcolorbox}
 \\end{multicols}
 \\end{document}
-`,y=`\\documentclass[12pt,a4paper,landscape]{article}
+`,
+    y = `\\documentclass[12pt,a4paper,landscape]{article}
 \\usepackage[margin=1.5cm]{geometry}
 \\usepackage{amsmath,array,tabularx,colortbl,multirow}
 \\usepackage[xanh]{sangtex}
@@ -1038,7 +1058,8 @@ Bayes: $\\Pb{B\\mid A}=\\dfrac{\\Pb B\\,\\Pb{A\\mid B}}{\\Pb A}$
 \\rowcolor{sangnhat}\\multirow{-3}{*}{Chiều} & 3 & & & & Họp tổ & & \\\\ \\hline
 \\end{tabularx}
 \\end{document}
-`,k=`\\documentclass[12pt,a4paper]{article}
+`,
+    k = `\\documentclass[12pt,a4paper]{article}
 \\usepackage{amsmath,amssymb,tikz,tkz-tab,graphicx}
 \\usepackage[top=1.5cm,bottom=1.7cm,left=1.7cm,right=1.5cm]{geometry}
 \\usepackage[dethi]{ex_test}   % đổi thành [loigiai] để in lời giải, [color] để soát đáp án
@@ -1110,4 +1131,7 @@ Một vật chuyển động với vận tốc $v(t)=3t^2+1$ (m/s). Quãng đư�
 % \\noindent Phần II.\\par \\inputansbox[2]{2}{phan2}
 % \\noindent Phần III.\\par \\inputansbox[1]{4}{phan3}
 \\end{document}
-`;export{k as _,y as a,$ as b,x as c,f as d,b as e,p as f,d as g,u as h,l as i,m as j,r as k,g as l,s as m,h as n,o,c as p,a as q,i as r,t as s,e as t,n as u};
+`;
+export {
+    k as _, y as a, $ as b, x as c, f as d, b as e, p as f, d as g, u as h, l as i, m as j, r as k, g as l, s as m, h as n, o, c as p, a as q, i as r, t as s, e as t, n as u
+};

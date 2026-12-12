@@ -1,4 +1,4 @@
-const n=`%%@phan mc
+const n = `%%@phan mc
 \\begin{ex}%[12CN1N1-1]
 Trong mạch điện xoay chiều ba pha đối xứng, ba sức điện động ở ba pha có cùng biên độ, cùng tần số và lệch pha nhau từng đôi một góc
 \\choice
@@ -180,7 +180,14 @@ Một nhóm học sinh thiết kế mô hình tưới cây tự động sử d�
 \\itemch Vi điều khiển có nhiều chân giao tiếp (như I2C) dễ dàng kết nối thêm màn hình hiển thị hoặc mô-đun Wi-Fi.
 \\end{itemchoice}}
 \\end{ex}
-`,s=Object.freeze(Object.defineProperty({__proto__:null,default:n},Symbol.toStringTag,{value:"Module"})),t=`%%@phan mc
+`,
+    s = Object.freeze(Object.defineProperty({
+        __proto__: null,
+        default: n
+    }, Symbol.toStringTag, {
+        value: "Module"
+    })),
+    t = `%%@phan mc
 \\begin{ex}%[12CN5N1-1]
 Theo mục đích sử dụng chủ yếu ở Việt Nam, rừng được phân chia thành ba loại cơ bản nào sau đây?
 \\choice
@@ -350,7 +357,14 @@ Xét ứng dụng công nghệ cao trong nuôi trồng thuỷ sản theo mô hì
 \\itemch Nhật kí nuôi là tiêu chuẩn bắt buộc của VietGAP, GlobalGAP và truy xuất nguồn gốc.
 \\end{itemchoice}}
 \\end{ex}
-`,v=Object.freeze(Object.defineProperty({__proto__:null,default:t},Symbol.toStringTag,{value:"Module"})),h=`%%@phan mc
+`,
+    v = Object.freeze(Object.defineProperty({
+        __proto__: null,
+        default: t
+    }, Symbol.toStringTag, {
+        value: "Module"
+    })),
+    h = `%%@phan mc
 \\begin{ex}%[0D1N1-1]
 Trong các câu sau, câu nào là một mệnh đề?
 \\choice{Trời đẹp quá!}{\\True $2$ là số nguyên tố.}{Bạn học bài chưa?}{$x+1>0$.}
@@ -472,7 +486,14 @@ Parabol $y=ax^2+bx+c$ đi qua ba điểm $(0;1)$, $(1;0)$, $(2;1)$. Tính $a-b+c
 (1,5 điểm) Cho tam giác $ABC$ có trọng tâm $G$ và $M$ là trung điểm của $BC$. Chứng minh $\\overrightarrow{GA}+\\overrightarrow{GB}+\\overrightarrow{GC}=\\vec{0}$.
 \\loigiai{$\\overrightarrow{GB}+\\overrightarrow{GC}=2\\overrightarrow{GM}=-\\overrightarrow{GA}$.}
 \\end{bt}
-`,y=Object.freeze(Object.defineProperty({__proto__:null,default:h},Symbol.toStringTag,{value:"Module"})),i=`%%@phan mc
+`,
+    y = Object.freeze(Object.defineProperty({
+        __proto__: null,
+        default: h
+    }, Symbol.toStringTag, {
+        value: "Module"
+    })),
+    i = `%%@phan mc
 \\begin{ex}%[1D1N1-1]
 Góc có số đo $150^\\circ$ đổi sang radian là
 \\choice{$\\dfrac{2\\pi}{3}$}{\\True $\\dfrac{5\\pi}{6}$}{$\\dfrac{3\\pi}{4}$}{$\\dfrac{7\\pi}{6}$}
@@ -594,7 +615,14 @@ Cấp số nhân có $u_1=1$, $q=2$. Tính tổng $10$ số hạng đầu tiên.
 (1,5 điểm) Cho hình chóp $S.ABCD$ có đáy là hình bình hành tâm $O$. Gọi $M$ là trung điểm của $SC$. Chứng minh $OM\\parallel(SAB)$.
 \\loigiai{$OM$ là đường trung bình của tam giác $SAC$ nên $OM\\parallel SA$. Mà $SA\\subset(SAB)$ và $OM\\not\\subset(SAB)$ nên $OM\\parallel(SAB)$.}
 \\end{bt}
-`,T=Object.freeze(Object.defineProperty({__proto__:null,default:i},Symbol.toStringTag,{value:"Module"})),c=`%%@phan mc
+`,
+    T = Object.freeze(Object.defineProperty({
+        __proto__: null,
+        default: i
+    }, Symbol.toStringTag, {
+        value: "Module"
+    })),
+    c = `%%@phan mc
 \\begin{ex}%[2D4N1-1]
 Họ nguyên hàm của hàm số $f(x)=2x+\\cos x$ là
 \\choice
@@ -812,7 +840,14 @@ Một hộp có $5$ viên bi đỏ và $3$ viên bi xanh. Lấy ngẫu nhiên đ
 \\shortans[oly]{0,46}
 \\loigiai{$P=\\dfrac{\\mathrm{C}_5^2+\\mathrm{C}_3^2}{\\mathrm{C}_8^2}=\\dfrac{13}{28}\\approx0{,}46$.}
 \\end{ex}
-`,k=Object.freeze(Object.defineProperty({__proto__:null,default:c},Symbol.toStringTag,{value:"Module"})),g=`%%@phan mc
+`,
+    k = Object.freeze(Object.defineProperty({
+        __proto__: null,
+        default: c
+    }, Symbol.toStringTag, {
+        value: "Module"
+    })),
+    g = `%%@phan mc
 \\begin{ex}%[12DL1N1-1]
 Việt Nam nằm ở rìa phía đông của bán đảo Đông Dương, gần trung tâm khu vực nào sau đây?
 \\choice
@@ -1037,7 +1072,14 @@ Năm 2023, diện tích gieo trồng lúa cả nước đạt $7{,}1\\text{ tri�
 \\shortans[oly]{61,3}
 \\loigiai{Đổi $43{,}5\\text{ triệu tấn} = 435\\text{ triệu tạ}$. Năng suất $= \\dfrac{435}{7{,}1} \\approx 61{,}27 \\approx 61{,}3\\text{ tạ/ha}$.}
 \\end{ex}
-`,_=Object.freeze(Object.defineProperty({__proto__:null,default:g},Symbol.toStringTag,{value:"Module"})),e=`%%@phan mc
+`,
+    _ = Object.freeze(Object.defineProperty({
+        __proto__: null,
+        default: g
+    }, Symbol.toStringTag, {
+        value: "Module"
+    })),
+    e = `%%@phan mc
 \\begin{ex}%[12KT1N1-1]
 Chỉ tiêu nào sau đây thường được sử dụng để đo lường tổng giá trị bằng tiền của tất cả hàng hoá và dịch vụ cuối cùng được sản xuất ra trên lãnh thổ một quốc gia trong một thời kì nhất định?
 \\choice
@@ -1207,7 +1249,14 @@ Theo Công ước Liên hợp quốc về Luật Biển năm 1982 (UNCLOS 1982),
 \\itemch Pháp luật quốc tế bảo vệ quyền lợi chính đáng của doanh nghiệp và thúc đẩy thương mại bền vững.
 \\end{itemchoice}}
 \\end{ex}
-`,C=Object.freeze(Object.defineProperty({__proto__:null,default:e},Symbol.toStringTag,{value:"Module"})),a=`%%@phan mc
+`,
+    C = Object.freeze(Object.defineProperty({
+        __proto__: null,
+        default: e
+    }, Symbol.toStringTag, {
+        value: "Module"
+    })),
+    a = `%%@phan mc
 \\begin{ex}%[12HH1N1-1]
 Công thức cấu tạo thu gọn của ester ethyl acetate là
 \\choice
@@ -1408,7 +1457,14 @@ Chuẩn độ $20{,}0\\text{ mL}$ dung dịch $\\mathrm{FeSO_4}$ trong môi trư
 \\shortans[oly]{0,05}
 \\loigiai{Từ tỉ lệ $5\\mathrm{Fe^{2+}} : 1\\mathrm{MnO_4^-}$, ta có $n_{\\mathrm{Fe^{2+}}} = 5\\cdot 0{,}01 \\cdot 0{,}02 = 0{,}001\\text{ mol} \\Rightarrow C_M = \\dfrac{0{,}001}{0{,}02} = 0{,}05\\text{ M}$.}
 \\end{ex}
-`,H=Object.freeze(Object.defineProperty({__proto__:null,default:a},Symbol.toStringTag,{value:"Module"})),$=`%%@phan mc
+`,
+    H = Object.freeze(Object.defineProperty({
+        __proto__: null,
+        default: a
+    }, Symbol.toStringTag, {
+        value: "Module"
+    })),
+    $ = `%%@phan mc
 \\begin{ex}%[9KHTN1N1-1]
 \\textit{(Phân môn Vật lí)} Động năng của một vật có khối lượng $m$ đang chuyển động với tốc độ $v$ được xác định bằng công thức
 \\choice
@@ -1590,7 +1646,14 @@ Viết phương trình hoá học của phản ứng ester hoá giữa acetic ac
 \\dapso{Ethyl acetate ($\\mathrm{CH_3COOC_2H_5}$)}
 \\loigiai{$\\mathrm{CH_3COOH + C_2H_5OH \\stackrel{\\mathrm{H_2SO_4\\text{ đặc},\\,t^\\circ}}{\\rightleftharpoons} CH_3COOC_2H_5 + H_2O}$. Sản phẩm hữu cơ là ethyl acetate có mùi thơm đặc trưng.}
 \\end{bt}
-`,N=Object.freeze(Object.defineProperty({__proto__:null,default:$},Symbol.toStringTag,{value:"Module"})),o=`%%@phan mc
+`,
+    N = Object.freeze(Object.defineProperty({
+        __proto__: null,
+        default: $
+    }, Symbol.toStringTag, {
+        value: "Module"
+    })),
+    o = `%%@phan mc
 \\begin{ex}%[12LS1N1-1]
 Một trong những mục tiêu hàng đầu của tổ chức Liên hợp quốc được ghi nhận trong Hiến chương (năm 1945) là
 \\choice
@@ -1772,7 +1835,14 @@ Tháng 7/1920, Nguyễn Ái Quốc đọc \\textit{Sơ thảo lần thứ nhất
 \\itemch Hợp tác chiến lược mở rộng thị trường, chuyển giao khoa học -- công nghệ và giữ vững môi trường hoà bình.
 \\end{itemchoice}}
 \\end{ex}
-`,A=Object.freeze(Object.defineProperty({__proto__:null,default:o},Symbol.toStringTag,{value:"Module"})),r=`%%@phan mc
+`,
+    A = Object.freeze(Object.defineProperty({
+        __proto__: null,
+        default: o
+    }, Symbol.toStringTag, {
+        value: "Module"
+    })),
+    r = `%%@phan mc
 \\begin{ex}%[9LSDL1N1-1]
 \\textit{(Phân môn Lịch sử)} Cách mạng tháng Mười Nga năm 1917 thắng lợi đã dẫn tới sự ra đời của
 \\choice
@@ -1934,7 +2004,14 @@ Tháng 7/1920, Nguyễn Ái Quốc đọc \\textit{Sơ thảo lần thứ nhất
 \\dapso{Đất phù sa màu mỡ, khí hậu nóng ẩm, mạng lưới sông ngòi kênh rạch dày đặc}
 \\loigiai{Địa hình bằng phẳng, diện tích đất phù sa ngọt rộng lớn; khí hậu cận xích đạo nóng ẩm quanh năm ít bão lớn; hệ thống sông Tiền, sông Hậu và kênh rạch dày đặc cùng bờ biển dài nhiều bãi triều, rừng ngập mặn thuận lợi cho lúa gạo, cây ăn quả và nuôi trồng thuỷ sản.}
 \\end{bt}
-`,q=Object.freeze(Object.defineProperty({__proto__:null,default:r},Symbol.toStringTag,{value:"Module"})),u=`%%@chuong 0D1 | Mệnh đề và tập hợp
+`,
+    q = Object.freeze(Object.defineProperty({
+        __proto__: null,
+        default: r
+    }, Symbol.toStringTag, {
+        value: "Module"
+    })),
+    u = `%%@chuong 0D1 | Mệnh đề và tập hợp
 \\begin{sangdinhnghia}[Mệnh đề]
 Mệnh đề là câu khẳng định hoặc đúng hoặc sai.
 \\end{sangdinhnghia}
@@ -1982,7 +2059,14 @@ Quy tắc ba điểm: $\\overrightarrow{AB}+\\overrightarrow{BC}=\\overrightarro
 Rút gọn $\\overrightarrow{AB}-\\overrightarrow{CB}$.
 \\loigiai{$\\overrightarrow{AB}+\\overrightarrow{BC}=\\overrightarrow{AC}$.}
 \\end{vd}
-`,f=Object.freeze(Object.defineProperty({__proto__:null,default:u},Symbol.toStringTag,{value:"Module"})),m=`%%@chuong 1D1 | Hàm số lượng giác và phương trình lượng giác
+`,
+    f = Object.freeze(Object.defineProperty({
+        __proto__: null,
+        default: u
+    }, Symbol.toStringTag, {
+        value: "Module"
+    })),
+    m = `%%@chuong 1D1 | Hàm số lượng giác và phương trình lượng giác
 \\begin{sangghinho}[Phương trình cơ bản]
 $\\sin x=\\sin\\alpha\\Leftrightarrow x=\\alpha+k2\\pi$ hoặc $x=\\pi-\\alpha+k2\\pi$;\\quad $\\cos x=\\cos\\alpha\\Leftrightarrow x=\\pm\\alpha+k2\\pi$.
 \\end{sangghinho}
@@ -2030,7 +2114,14 @@ Giá trị đại diện của nhóm $[a;b)$ là $\\dfrac{a+b}{2}$.
 Tìm giá trị đại diện của nhóm $[40;50)$.
 \\loigiai{Bằng $45$.}
 \\end{vd}
-`,B=Object.freeze(Object.defineProperty({__proto__:null,default:m},Symbol.toStringTag,{value:"Module"})),l=`%%@chuong 2D1 | Ứng dụng đạo hàm
+`,
+    B = Object.freeze(Object.defineProperty({
+        __proto__: null,
+        default: m
+    }, Symbol.toStringTag, {
+        value: "Module"
+    })),
+    l = `%%@chuong 2D1 | Ứng dụng đạo hàm
 \\begin{sangdinhli}[Tính đơn điệu]
 Cho $f$ có đạo hàm trên khoảng $K$. Nếu $f'(x)>0$ với mọi $x\\in K$ thì $f$ đồng biến trên $K$; nếu $f'(x)<0$ thì $f$ nghịch biến trên $K$.
 \\end{sangdinhli}
@@ -2102,7 +2193,14 @@ $R$ bằng đầu mút phải của nhóm cuối trừ đầu mút trái của n
 Mẫu số liệu có các nhóm $[0;5)$, $[5;10)$, $[10;15)$. Tính khoảng biến thiên.
 \\loigiai{$R=15-0=15$.}
 \\end{vd}
-`,S=Object.freeze(Object.defineProperty({__proto__:null,default:l},Symbol.toStringTag,{value:"Module"})),d=`%%@phan mc
+`,
+    S = Object.freeze(Object.defineProperty({
+        __proto__: null,
+        default: l
+    }, Symbol.toStringTag, {
+        value: "Module"
+    })),
+    d = `%%@phan mc
 \\begin{ex}%[12SH1N1-1]
 Bốn loại đơn phân cấu tạo nên phân tử DNA là các nucleotide có nitrogenous base là
 \\choice
@@ -2313,7 +2411,14 @@ Trong một hệ sinh thái ao hồ, năng lượng tích luỹ ở sinh vật s
 \\shortans[oly]{12,5}
 \\loigiai{Hiệu suất sinh thái $H = \\dfrac{250}{2000}\\cdot 100\\% = 12{,}5\\%$.}
 \\end{ex}
-`,O=Object.freeze(Object.defineProperty({__proto__:null,default:d},Symbol.toStringTag,{value:"Module"})),x=`%%@phan mc
+`,
+    O = Object.freeze(Object.defineProperty({
+        __proto__: null,
+        default: d
+    }, Symbol.toStringTag, {
+        value: "Module"
+    })),
+    x = `%%@phan mc
 \\begin{ex}%[12TH1N1-1]
 Trí tuệ nhân tạo (AI) tạo sinh như các mô hình ngôn ngữ lớn có khả năng nổi bật nào sau đây?
 \\choice
@@ -2497,7 +2602,14 @@ print(dem\\_chan([3, 8, 5, 12, 7, 4]))
 \\itemch Cú pháp SQL hợp lệ, lọc đúng bản ghi có \\texttt{NamXB >= 2022}.
 \\end{itemchoice}}
 \\end{ex}
-`,D=Object.freeze(Object.defineProperty({__proto__:null,default:x},Symbol.toStringTag,{value:"Module"})),b=`%%@phan mc
+`,
+    D = Object.freeze(Object.defineProperty({
+        __proto__: null,
+        default: x
+    }, Symbol.toStringTag, {
+        value: "Module"
+    })),
+    b = `%%@phan mc
 \\begin{ex}%[9T1N1-1]
 Điều kiện xác định của biểu thức $\\sqrt{2x - 6}$ là
 \\choice
@@ -2660,7 +2772,14 @@ Cho đường tròn $(O; R)$ và điểm $M$ nằm ngoài đường tròn sao ch
 \\item Trong $\\triangle OAM$ vuông tại $A$: $MA = \\sqrt{OM^2 - OA^2} = \\sqrt{4R^2 - R^2} = R\\sqrt{3}$. Lại có $\\sin\\widehat{AMO} = \\dfrac{OA}{OM} = \\dfrac{1}{2} \\Rightarrow \\widehat{AMO} = 30^\\circ \\Rightarrow \\widehat{AMB} = 60^\\circ$.
 \\end{enumEX}}
 \\end{bt}
-`,V=Object.freeze(Object.defineProperty({__proto__:null,default:b},Symbol.toStringTag,{value:"Module"})),p=`%%@phan mc
+`,
+    V = Object.freeze(Object.defineProperty({
+        __proto__: null,
+        default: b
+    }, Symbol.toStringTag, {
+        value: "Module"
+    })),
+    p = `%%@phan mc
 \\begin{ex}%[12VL1N1-1]
 Quá trình chuyển từ thể rắn sang thể lỏng của các chất được gọi là
 \\choice
@@ -2882,4 +3001,48 @@ Hạt nhân $^4_2\\mathrm{He}$ có độ hụt khối $\\Delta m = 0{,}0304\\tex
 \\shortans[oly]{7,08}
 \\loigiai{$E_{\\text{lk}} = \\Delta m\\cdot c^2 = 0{,}0304 \\cdot 931{,}5 = 28{,}3176\\text{ MeV} \\Rightarrow E_{\\text{lkr}} = \\dfrac{28{,}3176}{4} \\approx 7{,}08\\text{ MeV/nucleon}$.}
 \\end{ex}
-`,L=Object.freeze(Object.defineProperty({__proto__:null,default:p},Symbol.toStringTag,{value:"Module"}));export{A,q as B,f as C,B as D,S as E,O as F,D as G,V as H,L as I,p as _,b as a,x as b,d as c,l as d,m as e,u as f,r as g,o as h,$ as i,a as j,e as k,g as l,c as m,i as n,h as o,t as p,n as q,s as r,v as s,y as t,T as u,k as v,_ as w,C as x,H as y,N as z};
+`,
+    L = Object.freeze(Object.defineProperty({
+        __proto__: null,
+        default: p
+    }, Symbol.toStringTag, {
+        value: "Module"
+    }));
+export {
+    A,
+    q as B,
+    f as C,
+    B as D,
+    S as E,
+    O as F,
+    D as G,
+    V as H,
+    L as I,
+    p as _,
+    b as a,
+    x as b,
+    d as c,
+    l as d,
+    m as e,
+    u as f,
+    r as g,
+    o as h,
+    $ as i,
+    a as j,
+    e as k,
+    g as l,
+    c as m,
+    i as n,
+    h as o,
+    t as p,
+    n as q,
+    s as r,
+    v as s,
+    y as t,
+    T as u,
+    k as v,
+    _ as w,
+    C as x,
+    H as y,
+    N as z
+};
